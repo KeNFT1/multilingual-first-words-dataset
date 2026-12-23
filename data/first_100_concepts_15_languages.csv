@@ -1,0 +1,101 @@
+concept_id,category,concept_gloss,en,es,fr,de,pt,it,zh,zh_pinyin,ja,ja_romaji,ko,ko_romanization,hi,hi_romanization,tl,vi,ar,ar_romanization,sw,nl
+C001,People,mother / mommy,mama,mamá,maman,Mama,mamãe,mamma,妈妈,māma,ママ,mama,엄마,eomma,माँ,maa,nanay,mẹ,ماما,mama,mama,mama
+C002,People,father / daddy,dada,papá,papa,Papa,papai,papà,爸爸,bàba,パパ,papa,아빠,appa,पापा,papa,tatay,bố,بابا,baba,baba,papa
+C003,People,baby,baby,bebé,bébé,Baby,bebê,bimbo,宝宝,bǎobao,あかちゃん,akachan,아기,agi,शिशु,shishu,sanggol,em bé,رضيع,radi',mtoto mchanga,baby
+C004,People,grandmother / grandma,grandma,abuela,mamie,Oma,vovó,nonna,奶奶,nǎinai,おばあちゃん,obāchan,할머니,halmeoni,दादी,dadi,lola,bà,جدة,jadda,bibi,oma
+C005,People,grandfather / grandpa,grandpa,abuelo,papi,Opa,vovô,nonno,爷爷,yéye,おじいちゃん,ojīchan,할아버지,harabeoji,दादा,dada,lolo,ông,جد,jadd,babu,opa
+C006,People,sister,sister,hermana,sœur,Schwester,irmã,sorella,姐姐,jiějie,おねえちゃん,onēchan,언니,eonni,बहन,bahan,ate,chị,أخت,ukht,dada,zus
+C007,People,brother,brother,hermano,frère,Bruder,irmão,fratello,哥哥,gēge,おにいちゃん,onīchan,오빠,oppa,भाई,bhai,kuya,anh,أخ,akh,kaka,broer
+C008,People,friend,friend,amigo,ami,Freund,amigo,amico,朋友,péngyou,ともだち,tomodachi,친구,chingu,दोस्त,dost,kaibigan,bạn,صديق,sadiq,rafiki,vriend
+C009,People,child / kid,kid,niño,enfant,Kind,criança,bambino,孩子,háizi,こども,kodomo,아이,ai,बच्चा,bachcha,bata,trẻ em,طفل,tifl,mtoto,kind
+C010,People,teacher,teacher,maestra,maîtresse,Lehrer,professora,maestra,老师,lǎoshī,せんせい,sensei,선생님,seonsaengnim,शिक्षक,shikshak,guro,cô giáo,معلمة,mu'allima,mwalimu,juf
+C011,Food & Drink,water,water,agua,eau,Wasser,água,acqua,水,shuǐ,みず,mizu,물,mul,पानी,paani,tubig,nước,ماء,ma',maji,water
+C012,Food & Drink,milk,milk,leche,lait,Milch,leite,latte,牛奶,niúnǎi,ぎゅうにゅう,gyūnyū,우유,uyu,दूध,doodh,gatas,sữa,حليب,halib,maziwa,melk
+C013,Food & Drink,banana,banana,plátano,banane,Banane,banana,banana,香蕉,xiāngjiāo,バナナ,banana,바나나,banana,केला,kela,saging,chuối,موز,mawz,ndizi,banaan
+C014,Food & Drink,apple,apple,manzana,pomme,Apfel,maçã,mela,苹果,píngguǒ,りんご,ringo,사과,sagwa,सेब,seb,mansanas,táo,تفاحة,tuffaha,tufaha,appel
+C015,Food & Drink,bread,bread,pan,pain,Brot,pão,pane,面包,miànbāo,パン,pan,빵,ppang,रोटी,roti,tinapay,bánh mì,خبز,khubz,mkate,brood
+C016,Food & Drink,rice,rice,arroz,riz,Reis,arroz,riso,米饭,mǐfàn,ごはん,gohan,밥,bap,चावल,chawal,kanin,cơm,أرز,aruzz,wali,rijst
+C017,Food & Drink,cookie / biscuit,cookie,galleta,biscuit,Keks,biscoito,biscotto,饼干,bǐnggān,クッキー,kukkī,과자,gwaja,बिस्कुट,biskut,biskwit,bánh quy,بسكويت,baskawit,biskuti,koekje
+C018,Food & Drink,cheese,cheese,queso,fromage,Käse,queijo,formaggio,奶酪,nǎilào,チーズ,chīzu,치즈,chijeu,पनीर,paneer,keso,phô mai,جبن,jubn,jibini,kaas
+C019,Food & Drink,egg,egg,huevo,œuf,Ei,ovo,uovo,鸡蛋,jīdàn,たまご,tamago,계란,gyeran,अंडा,anda,itlog,trứng,بيض,bayd,yai,ei
+C020,Food & Drink,juice,juice,jugo,jus,Saft,suco,succo,果汁,guǒzhī,ジュース,jūsu,주스,juseu,जूस,joos,katas,nước ép,عصير,asir,juisi,sap
+C021,Animals,dog,dog,perro,chien,Hund,cachorro,cane,狗狗,gǒugou,いぬ,inu,강아지,gangaji,कुत्ता,kutta,aso,chó,كلب,kalb,mbwa,hond
+C022,Animals,cat,cat,gato,chat,Katze,gato,gatto,猫咪,māomī,ねこ,neko,고양이,goyangi,बिल्ली,billi,pusa,mèo,قطة,qitta,paka,poes
+C023,Animals,bird,bird,pájaro,oiseau,Vogel,pássaro,uccello,小鸟,xiǎoniǎo,とり,tori,새,sae,चिड़िया,chidiya,ibon,chim,عصفور,usfur,ndege,vogel
+C024,Animals,fish,fish,pez,poisson,Fisch,peixe,pesce,鱼,yú,さかな,sakana,물고기,mulgogi,मछली,machhli,isda,cá,سمكة,samaka,samaki,vis
+C025,Animals,duck,duck,pato,canard,Ente,pato,anatra,鸭子,yāzi,あひる,ahiru,오리,ori,बत्तख,battakh,pato,vịt,بطة,batta,bata,eend
+C026,Animals,cow,cow,vaca,vache,Kuh,vaca,mucca,奶牛,nǎiniú,うし,ushi,소,so,गाय,gaay,baka,bò,بقرة,baqara,ng'ombe,koe
+C027,Animals,pig,pig,cerdo,cochon,Schwein,porco,maiale,小猪,xiǎozhū,ぶた,buta,돼지,dwaeji,सूअर,suar,baboy,lợn,خنزير,khinzir,nguruwe,varken
+C028,Animals,bear,bear,oso,ours,Bär,urso,orso,熊,xióng,くま,kuma,곰,gom,भालू,bhalu,oso,gấu,دب,dubb,dubu,beer
+C029,Animals,rabbit / bunny,bunny,conejo,lapin,Hase,coelho,coniglio,兔子,tùzi,うさぎ,usagi,토끼,tokki,खरगोश,khargosh,kuneho,thỏ,أرنب,arnab,sungura,konijn
+C030,Animals,butterfly,butterfly,mariposa,papillon,Schmetterling,borboleta,farfalla,蝴蝶,húdié,ちょうちょ,chōcho,나비,nabi,तितली,titli,paruparo,bướm,فراشة,farasha,kipepeo,vlinder
+C031,Nature,sun,sun,sol,soleil,Sonne,sol,sole,太阳,tàiyáng,たいよう,taiyō,해,hae,सूरज,sooraj,araw,mặt trời,شمس,shams,jua,zon
+C032,Nature,moon,moon,luna,lune,Mond,lua,luna,月亮,yuèliang,つき,tsuki,달,dal,चाँद,chaand,buwan,mặt trăng,قمر,qamar,mwezi,maan
+C033,Nature,star,star,estrella,étoile,Stern,estrela,stella,星星,xīngxing,ほし,hoshi,별,byeol,तारा,tara,bituin,ngôi sao,نجمة,najma,nyota,ster
+C034,Nature,rain,rain,lluvia,pluie,Regen,chuva,pioggia,雨,yǔ,あめ,ame,비,bi,बारिश,baarish,ulan,mưa,مطر,matar,mvua,regen
+C035,Nature,tree,tree,árbol,arbre,Baum,árvore,albero,树,shù,き,ki,나무,namu,पेड़,ped,puno,cây,شجرة,shajara,mti,boom
+C036,Nature,flower,flower,flor,fleur,Blume,flor,fiore,花,huā,はな,hana,꽃,kkot,फूल,phool,bulaklak,hoa,زهرة,zahra,ua,bloem
+C037,Nature,sky,sky,cielo,ciel,Himmel,céu,cielo,天空,tiānkōng,そら,sora,하늘,haneul,आसमान,aasmaan,langit,bầu trời,سماء,sama',anga,lucht
+C038,Nature,cloud,cloud,nube,nuage,Wolke,nuvem,nuvola,云,yún,くも,kumo,구름,gureum,बादल,baadal,ulap,mây,سحابة,sahaba,wingu,wolk
+C039,Nature,wind,wind,viento,vent,Wind,vento,vento,风,fēng,かぜ,kaze,바람,baram,हवा,hawa,hangin,gió,ريح,rih,upepo,wind
+C040,Nature,snow,snow,nieve,neige,Schnee,neve,neve,雪,xuě,ゆき,yuki,눈,nun,बर्फ़,barf,niyebe,tuyết,ثلج,thalj,theluji,sneeuw
+C041,Daily Routines,bath,bath,baño,bain,Bad,banho,bagnetto,洗澡,xǐzǎo,おふろ,ofuro,목욕,mogyok,नहाना,nahana,ligo,tắm,حمام,hammam,kuoga,bad
+C042,Daily Routines,bed,bed,cama,lit,Bett,cama,letto,床,chuáng,ベッド,beddo,침대,chimdae,बिस्तर,bistar,kama,giường,سرير,sarir,kitanda,bed
+C043,Daily Routines,diaper / nappy,diaper,pañal,couche,Windel,fralda,pannolino,尿布,niàobù,おむつ,omutsu,기저귀,gijeogwi,डायपर,daaypar,lampin,tã,حفاضة,hifada,nepi,luier
+C044,Daily Routines,bottle,bottle,biberón,biberon,Flasche,mamadeira,biberon,奶瓶,nǎipíng,ほにゅうびん,honyūbin,젖병,jeotbyeong,बोतल,botal,bote,bình sữa,رضاعة,radda'a,chupa,fles
+C045,Daily Routines,spoon,spoon,cuchara,cuillère,Löffel,colher,cucchiaio,勺子,sháozi,スプーン,supūn,숟가락,sutgarak,चम्मच,chammach,kutsara,thìa,ملعقة,mil'aqa,kijiko,lepel
+C046,Daily Routines,cup,cup,taza,tasse,Becher,copo,tazza,杯子,bēizi,コップ,koppu,컵,keop,कप,kap,tasa,cốc,كوب,kub,kikombe,beker
+C047,Daily Routines,shoe,shoe,zapato,chaussure,Schuh,sapato,scarpa,鞋子,xiézi,くつ,kutsu,신발,sinbal,जूता,joota,sapatos,giày,حذاء,hidha',kiatu,schoen
+C048,Daily Routines,hat,hat,sombrero,chapeau,Mütze,chapéu,cappello,帽子,màozi,ぼうし,bōshi,모자,moja,टोपी,topi,sumbrero,mũ,قبعة,qubba'a,kofia,muts
+C049,Daily Routines,soap,soap,jabón,savon,Seife,sabonete,sapone,肥皂,féizào,せっけん,sekken,비누,binu,साबुन,saabun,sabon,xà phòng,صابون,sabun,sabuni,zeep
+C050,Daily Routines,blanket,blanket,manta,couverture,Decke,cobertor,coperta,毯子,tǎnzi,もうふ,mōfu,이불,ibul,कंबल,kambal,kumot,chăn,بطانية,battaniyya,blanketi,deken
+C051,Action Words,eat,eat,comer,manger,essen,comer,mangiare,吃,chī,たべる,taberu,먹다,meokda,खाना,khaana,kain,ăn,أكل,akala,kula,eten
+C052,Action Words,drink,drink,beber,boire,trinken,beber,bere,喝,hē,のむ,nomu,마시다,masida,पीना,peena,inom,uống,شرب,shariba,kunywa,drinken
+C053,Action Words,sleep,sleep,dormir,dormir,schlafen,dormir,dormire,睡觉,shuìjiào,ねる,neru,자다,jada,सोना,sona,tulog,ngủ,نوم,nawm,kulala,slapen
+C054,Action Words,play,play,jugar,jouer,spielen,brincar,giocare,玩,wán,あそぶ,asobu,놀다,nolda,खेलना,khelna,laro,chơi,لعب,la'iba,kucheza,spelen
+C055,Action Words,go,go,ir,aller,gehen,ir,andare,走,zǒu,いく,iku,가다,gada,जाना,jaana,punta,đi,ذهب,dhahaba,kwenda,gaan
+C056,Action Words,come,come,venir,venir,kommen,vir,venire,来,lái,くる,kuru,오다,oda,आना,aana,halika,đến,تعال,ta'al,kuja,komen
+C057,Action Words,open,open,abrir,ouvrir,aufmachen,abrir,aprire,打开,dǎkāi,あける,akeru,열다,yeolda,खोलना,kholna,buksan,mở,افتح,iftah,fungua,openmaken
+C058,Action Words,look / see,look,mirar,regarder,gucken,olhar,guardare,看,kàn,みる,miru,보다,boda,देखना,dekhna,tingin,nhìn,انظر,unzur,tazama,kijken
+C059,Action Words,hug,hug,abrazo,câlin,kuscheln,abraço,abbraccio,抱抱,bàobao,ぎゅっ,gyu,안아줘,anajwo,गले लगाना,gale lagaana,yakap,ôm,حضن,hidn,kumbatia,knuffel
+C060,Action Words,jump,jump,saltar,sauter,hüpfen,pular,saltare,跳,tiào,とぶ,tobu,뛰다,ttwida,कूदना,koodna,talon,nhảy,قفز,qafaza,ruka,springen
+C061,Social/Polite,hello / hi,hi,hola,coucou,hallo,oi,ciao,你好,nǐhǎo,こんにちは,konnichiwa,안녕,annyeong,नमस्ते,namaste,kumusta,xin chào,مرحبا,marhaban,habari,hallo
+C062,Social/Polite,bye-bye / goodbye,bye-bye,adiós,au revoir,tschüss,tchau,ciao ciao,拜拜,bàibai,バイバイ,baibai,잘 가,jal ga,बाय-बाय,baay-baay,paalam,tạm biệt,مع السلامة,ma'a as-salama,kwaheri,dag
+C063,Social/Polite,please,please,por favor,s'il te plaît,bitte,por favor,per favore,请,qǐng,ちょうだい,chōdai,주세요,juseyo,कृपया,kripaya,pakiusap,làm ơn,من فضلك,min fadlik,tafadhali,alsjeblieft
+C064,Social/Polite,thank you,thank you,gracias,merci,danke,obrigado,grazie,谢谢,xièxie,ありがとう,arigatō,고마워,gomawo,धन्यवाद,dhanyavaad,salamat,cảm ơn,شكرا,shukran,asante,dank je
+C065,Social/Polite,yes,yes,sí,oui,ja,sim,sì,是,shì,はい,hai,응,eung,हाँ,haan,oo,có,نعم,na'am,ndiyo,ja
+C066,Social/Polite,no,no,no,non,nein,não,no,不要,bùyào,いや,iya,아니,ani,नहीं,nahin,hindi,không,لا,la,hapana,nee
+C067,Social/Polite,more,more,más,encore,mehr,mais,ancora,还要,háiyào,もっと,motto,더,deo,और,aur,pa,nữa,المزيد,al-mazid,zaidi,meer
+C068,Social/Polite,all done / finished,all done,listo,fini,fertig,acabou,finito,好了,hǎole,おしまい,oshimai,다 했어,da haesseo,खत्म,khatm,tapos na,xong rồi,خلص,khalas,imeisha,klaar
+C069,Social/Polite,sorry,sorry,perdón,pardon,Entschuldigung,desculpa,scusa,对不起,duìbuqǐ,ごめんね,gomen ne,미안해,mianhae,माफ़ करना,maaf karna,pasensya,xin lỗi,آسف,asif,samahani,sorry
+C070,Social/Polite,goodnight,night-night,buenas noches,bonne nuit,gute Nacht,boa noite,buonanotte,晚安,wǎn'ān,おやすみ,oyasumi,잘 자,jal ja,शुभ रात्रि,shubh ratri,magandang gabi,chúc ngủ ngon,تصبح على خير,tusbih ala khayr,lala salama,welterusten
+C071,Body,hand,hand,mano,main,Hand,mão,mano,手,shǒu,て,te,손,son,हाथ,haath,kamay,tay,يد,yad,mkono,hand
+C072,Body,foot,foot,pie,pied,Fuß,pé,piede,脚,jiǎo,あし,ashi,발,bal,पैर,pair,paa,chân,قدم,qadam,mguu,voet
+C073,Body,eye,eye,ojo,œil,Auge,olho,occhio,眼睛,yǎnjing,め,me,눈,nun,आँख,aankh,mata,mắt,عين,ayn,jicho,oog
+C074,Body,nose,nose,nariz,nez,Nase,nariz,naso,鼻子,bízi,はな,hana,코,ko,नाक,naak,ilong,mũi,أنف,anf,pua,neus
+C075,Body,mouth,mouth,boca,bouche,Mund,boca,bocca,嘴巴,zuǐba,くち,kuchi,입,ip,मुँह,munh,bibig,miệng,فم,fam,mdomo,mond
+C076,Body,ear,ear,oreja,oreille,Ohr,orelha,orecchio,耳朵,ěrduo,みみ,mimi,귀,gwi,कान,kaan,tainga,tai,أذن,udhun,sikio,oor
+C077,Body,belly / tummy,tummy,barriga,ventre,Bauch,barriga,pancino,肚子,dùzi,おなか,onaka,배,bae,पेट,pet,tiyan,bụng,بطن,batn,tumbo,buik
+C078,Body,head,head,cabeza,tête,Kopf,cabeça,testa,头,tóu,あたま,atama,머리,meori,सिर,sir,ulo,đầu,رأس,ra's,kichwa,hoofd
+C079,Body,hair,hair,pelo,cheveux,Haare,cabelo,capelli,头发,tóufa,かみ,kami,머리카락,meorikarak,बाल,baal,buhok,tóc,شعر,sha'r,nywele,haar
+C080,Body,tooth,tooth,diente,dent,Zahn,dente,dente,牙齿,yáchǐ,は,ha,이,i,दाँत,daant,ngipin,răng,سن,sinn,jino,tand
+C081,Objects,ball,ball,pelota,balle,Ball,bola,palla,球,qiú,ボール,bōru,공,gong,गेंद,gend,bola,bóng,كرة,kura,mpira,bal
+C082,Objects,book,book,libro,livre,Buch,livro,libro,书,shū,ほん,hon,책,chaek,किताब,kitaab,libro,sách,كتاب,kitab,kitabu,boek
+C083,Objects,car,car,coche,voiture,Auto,carro,macchina,汽车,qìchē,くるま,kuruma,자동차,jadongcha,गाड़ी,gaadi,kotse,xe hơi,سيارة,sayyara,gari,auto
+C084,Objects,bus,bus,autobús,bus,Bus,ônibus,autobus,公交车,gōngjiāochē,バス,basu,버스,beoseu,बस,bas,bus,xe buýt,حافلة,hafila,basi,bus
+C085,Objects,house / home,house,casa,maison,Haus,casa,casa,家,jiā,おうち,ouchi,집,jip,घर,ghar,bahay,nhà,بيت,bayt,nyumba,huis
+C086,Objects,door,door,puerta,porte,Tür,porta,porta,门,mén,ドア,doa,문,mun,दरवाज़ा,darwaza,pinto,cửa,باب,bab,mlango,deur
+C087,Objects,chair,chair,silla,chaise,Stuhl,cadeira,sedia,椅子,yǐzi,いす,isu,의자,uija,कुर्सी,kursi,upuan,ghế,كرسي,kursi,kiti,stoel
+C088,Objects,key,key,llave,clé,Schlüssel,chave,chiave,钥匙,yàoshi,かぎ,kagi,열쇠,yeolsoe,चाबी,chaabi,susi,chìa khóa,مفتاح,miftah,ufunguo,sleutel
+C089,Objects,phone,phone,teléfono,téléphone,Telefon,telefone,telefono,电话,diànhuà,でんわ,denwa,전화,jeonhwa,फ़ोन,fon,telepono,điện thoại,هاتف,hatif,simu,telefoon
+C090,Objects,light,light,luz,lumière,Licht,luz,luce,灯,dēng,でんき,denki,불,bul,रोशनी,roshni,ilaw,đèn,ضوء,daw',taa,licht
+C091,Feelings,happy,happy,feliz,content,froh,feliz,felice,开心,kāixīn,うれしい,ureshī,행복해,haengbokhae,खुश,khush,masaya,vui,سعيد,sa'id,furaha,blij
+C092,Feelings,sad,sad,triste,triste,traurig,triste,triste,难过,nánguò,かなしい,kanashī,슬퍼,seulpeo,उदास,udaas,malungkot,buồn,حزين,hazin,huzuni,verdrietig
+C093,Feelings,angry / mad,mad,enojado,fâché,wütend,bravo,arrabbiato,生气,shēngqì,おこった,okotta,화나,hwana,गुस्सा,gussa,galit,giận,غاضب,ghadib,hasira,boos
+C094,Feelings,tired / sleepy,sleepy,cansado,fatigué,müde,cansado,stanco,困,kùn,ねむい,nemui,졸려,jollyeo,थका,thaka,antok,buồn ngủ,نعسان,na'san,choka,moe
+C095,Feelings,hungry,hungry,hambre,faim,hungrig,fome,fame,饿,è,おなかすいた,onaka suita,배고파,baegopa,भूख,bhookh,gutom,đói,جائع,ja'i',njaa,honger
+C096,Feelings,thirsty,thirsty,sed,soif,durstig,sede,sete,渴,kě,のどかわいた,nodo kawaita,목말라,mongmalla,प्यास,pyaas,uhaw,khát,عطشان,atshan,kiu,dorst
+C097,Feelings,scared / afraid,scared,miedo,peur,Angst,medo,paura,害怕,hàipà,こわい,kowai,무서워,museowo,डर,dar,takot,sợ,خائف,kha'if,woga,bang
+C098,Feelings,hot,hot,caliente,chaud,heiß,quente,caldo,热,rè,あつい,atsui,뜨거워,tteugeowo,गरम,garam,mainit,nóng,حار,harr,moto,heet
+C099,Feelings,cold,cold,frío,froid,kalt,frio,freddo,冷,lěng,さむい,samui,추워,chuwo,ठंडा,thanda,malamig,lạnh,بارد,barid,baridi,koud
+C100,Feelings,hurt / ouch,ouch,ay,aïe,aua,ai,bua,痛,tòng,いたい,itai,아파,apa,दर्द,dard,aray,đau,آخ,akh,uma,au

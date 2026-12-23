@@ -1,0 +1,5818 @@
+{
+  "metadata": {
+    "title": "Multilingual Early First-Words Reference Dataset",
+    "version": "1.0.0",
+    "license": "CC-BY-4.0",
+    "concept_count": 100,
+    "language_count": 15,
+    "categories": [
+      "Action Words",
+      "Animals",
+      "Body",
+      "Daily Routines",
+      "Feelings",
+      "Food & Drink",
+      "Nature",
+      "Objects",
+      "People",
+      "Social/Polite"
+    ],
+    "languages": [
+      {
+        "code": "en",
+        "name": "English",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "es",
+        "name": "Spanish",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "fr",
+        "name": "French",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "de",
+        "name": "German",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "pt",
+        "name": "Portuguese",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "it",
+        "name": "Italian",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "zh",
+        "name": "Mandarin Chinese",
+        "script": "Simplified Chinese (Han)",
+        "romanization_field": "zh_pinyin"
+      },
+      {
+        "code": "ja",
+        "name": "Japanese",
+        "script": "Hiragana / Katakana",
+        "romanization_field": "ja_romaji"
+      },
+      {
+        "code": "ko",
+        "name": "Korean",
+        "script": "Hangul",
+        "romanization_field": "ko_romanization"
+      },
+      {
+        "code": "hi",
+        "name": "Hindi",
+        "script": "Devanagari",
+        "romanization_field": "hi_romanization"
+      },
+      {
+        "code": "tl",
+        "name": "Tagalog",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "vi",
+        "name": "Vietnamese",
+        "script": "Latin (Quốc ngữ)",
+        "romanization_field": null
+      },
+      {
+        "code": "ar",
+        "name": "Arabic",
+        "script": "Arabic",
+        "romanization_field": "ar_romanization"
+      },
+      {
+        "code": "sw",
+        "name": "Swahili",
+        "script": "Latin",
+        "romanization_field": null
+      },
+      {
+        "code": "nl",
+        "name": "Dutch",
+        "script": "Latin",
+        "romanization_field": null
+      }
+    ],
+    "disclaimer": "Early vocabulary development varies widely across individual children, families, and multilingual environments. This dataset is provided strictly for cultural, educational, computational linguistics, and family memory-journaling reference—never for clinical screening, speech-language pathology assessment, or medical diagnosis.",
+    "attribution": "Published by WordSprout (https://wordsprout.xyz)",
+    "repository": "https://github.com/KeNFT1/multilingual-first-words-dataset"
+  },
+  "concepts": [
+    {
+      "concept_id": "C001",
+      "category": "People",
+      "concept_gloss": "mother / mommy",
+      "languages": {
+        "en": {
+          "term": "mama"
+        },
+        "es": {
+          "term": "mamá"
+        },
+        "fr": {
+          "term": "maman"
+        },
+        "de": {
+          "term": "Mama"
+        },
+        "pt": {
+          "term": "mamãe"
+        },
+        "it": {
+          "term": "mamma"
+        },
+        "zh": {
+          "term": "妈妈",
+          "romanization": "māma"
+        },
+        "ja": {
+          "term": "ママ",
+          "romanization": "mama"
+        },
+        "ko": {
+          "term": "엄마",
+          "romanization": "eomma"
+        },
+        "hi": {
+          "term": "माँ",
+          "romanization": "maa"
+        },
+        "tl": {
+          "term": "nanay"
+        },
+        "vi": {
+          "term": "mẹ"
+        },
+        "ar": {
+          "term": "ماما",
+          "romanization": "mama"
+        },
+        "sw": {
+          "term": "mama"
+        },
+        "nl": {
+          "term": "mama"
+        }
+      }
+    },
+    {
+      "concept_id": "C002",
+      "category": "People",
+      "concept_gloss": "father / daddy",
+      "languages": {
+        "en": {
+          "term": "dada"
+        },
+        "es": {
+          "term": "papá"
+        },
+        "fr": {
+          "term": "papa"
+        },
+        "de": {
+          "term": "Papa"
+        },
+        "pt": {
+          "term": "papai"
+        },
+        "it": {
+          "term": "papà"
+        },
+        "zh": {
+          "term": "爸爸",
+          "romanization": "bàba"
+        },
+        "ja": {
+          "term": "パパ",
+          "romanization": "papa"
+        },
+        "ko": {
+          "term": "아빠",
+          "romanization": "appa"
+        },
+        "hi": {
+          "term": "पापा",
+          "romanization": "papa"
+        },
+        "tl": {
+          "term": "tatay"
+        },
+        "vi": {
+          "term": "bố"
+        },
+        "ar": {
+          "term": "بابا",
+          "romanization": "baba"
+        },
+        "sw": {
+          "term": "baba"
+        },
+        "nl": {
+          "term": "papa"
+        }
+      }
+    },
+    {
+      "concept_id": "C003",
+      "category": "People",
+      "concept_gloss": "baby",
+      "languages": {
+        "en": {
+          "term": "baby"
+        },
+        "es": {
+          "term": "bebé"
+        },
+        "fr": {
+          "term": "bébé"
+        },
+        "de": {
+          "term": "Baby"
+        },
+        "pt": {
+          "term": "bebê"
+        },
+        "it": {
+          "term": "bimbo"
+        },
+        "zh": {
+          "term": "宝宝",
+          "romanization": "bǎobao"
+        },
+        "ja": {
+          "term": "あかちゃん",
+          "romanization": "akachan"
+        },
+        "ko": {
+          "term": "아기",
+          "romanization": "agi"
+        },
+        "hi": {
+          "term": "शिशु",
+          "romanization": "shishu"
+        },
+        "tl": {
+          "term": "sanggol"
+        },
+        "vi": {
+          "term": "em bé"
+        },
+        "ar": {
+          "term": "رضيع",
+          "romanization": "radi'"
+        },
+        "sw": {
+          "term": "mtoto mchanga"
+        },
+        "nl": {
+          "term": "baby"
+        }
+      }
+    },
+    {
+      "concept_id": "C004",
+      "category": "People",
+      "concept_gloss": "grandmother / grandma",
+      "languages": {
+        "en": {
+          "term": "grandma"
+        },
+        "es": {
+          "term": "abuela"
+        },
+        "fr": {
+          "term": "mamie"
+        },
+        "de": {
+          "term": "Oma"
+        },
+        "pt": {
+          "term": "vovó"
+        },
+        "it": {
+          "term": "nonna"
+        },
+        "zh": {
+          "term": "奶奶",
+          "romanization": "nǎinai"
+        },
+        "ja": {
+          "term": "おばあちゃん",
+          "romanization": "obāchan"
+        },
+        "ko": {
+          "term": "할머니",
+          "romanization": "halmeoni"
+        },
+        "hi": {
+          "term": "दादी",
+          "romanization": "dadi"
+        },
+        "tl": {
+          "term": "lola"
+        },
+        "vi": {
+          "term": "bà"
+        },
+        "ar": {
+          "term": "جدة",
+          "romanization": "jadda"
+        },
+        "sw": {
+          "term": "bibi"
+        },
+        "nl": {
+          "term": "oma"
+        }
+      }
+    },
+    {
+      "concept_id": "C005",
+      "category": "People",
+      "concept_gloss": "grandfather / grandpa",
+      "languages": {
+        "en": {
+          "term": "grandpa"
+        },
+        "es": {
+          "term": "abuelo"
+        },
+        "fr": {
+          "term": "papi"
+        },
+        "de": {
+          "term": "Opa"
+        },
+        "pt": {
+          "term": "vovô"
+        },
+        "it": {
+          "term": "nonno"
+        },
+        "zh": {
+          "term": "爷爷",
+          "romanization": "yéye"
+        },
+        "ja": {
+          "term": "おじいちゃん",
+          "romanization": "ojīchan"
+        },
+        "ko": {
+          "term": "할아버지",
+          "romanization": "harabeoji"
+        },
+        "hi": {
+          "term": "दादा",
+          "romanization": "dada"
+        },
+        "tl": {
+          "term": "lolo"
+        },
+        "vi": {
+          "term": "ông"
+        },
+        "ar": {
+          "term": "جد",
+          "romanization": "jadd"
+        },
+        "sw": {
+          "term": "babu"
+        },
+        "nl": {
+          "term": "opa"
+        }
+      }
+    },
+    {
+      "concept_id": "C006",
+      "category": "People",
+      "concept_gloss": "sister",
+      "languages": {
+        "en": {
+          "term": "sister"
+        },
+        "es": {
+          "term": "hermana"
+        },
+        "fr": {
+          "term": "sœur"
+        },
+        "de": {
+          "term": "Schwester"
+        },
+        "pt": {
+          "term": "irmã"
+        },
+        "it": {
+          "term": "sorella"
+        },
+        "zh": {
+          "term": "姐姐",
+          "romanization": "jiějie"
+        },
+        "ja": {
+          "term": "おねえちゃん",
+          "romanization": "onēchan"
+        },
+        "ko": {
+          "term": "언니",
+          "romanization": "eonni"
+        },
+        "hi": {
+          "term": "बहन",
+          "romanization": "bahan"
+        },
+        "tl": {
+          "term": "ate"
+        },
+        "vi": {
+          "term": "chị"
+        },
+        "ar": {
+          "term": "أخت",
+          "romanization": "ukht"
+        },
+        "sw": {
+          "term": "dada"
+        },
+        "nl": {
+          "term": "zus"
+        }
+      }
+    },
+    {
+      "concept_id": "C007",
+      "category": "People",
+      "concept_gloss": "brother",
+      "languages": {
+        "en": {
+          "term": "brother"
+        },
+        "es": {
+          "term": "hermano"
+        },
+        "fr": {
+          "term": "frère"
+        },
+        "de": {
+          "term": "Bruder"
+        },
+        "pt": {
+          "term": "irmão"
+        },
+        "it": {
+          "term": "fratello"
+        },
+        "zh": {
+          "term": "哥哥",
+          "romanization": "gēge"
+        },
+        "ja": {
+          "term": "おにいちゃん",
+          "romanization": "onīchan"
+        },
+        "ko": {
+          "term": "오빠",
+          "romanization": "oppa"
+        },
+        "hi": {
+          "term": "भाई",
+          "romanization": "bhai"
+        },
+        "tl": {
+          "term": "kuya"
+        },
+        "vi": {
+          "term": "anh"
+        },
+        "ar": {
+          "term": "أخ",
+          "romanization": "akh"
+        },
+        "sw": {
+          "term": "kaka"
+        },
+        "nl": {
+          "term": "broer"
+        }
+      }
+    },
+    {
+      "concept_id": "C008",
+      "category": "People",
+      "concept_gloss": "friend",
+      "languages": {
+        "en": {
+          "term": "friend"
+        },
+        "es": {
+          "term": "amigo"
+        },
+        "fr": {
+          "term": "ami"
+        },
+        "de": {
+          "term": "Freund"
+        },
+        "pt": {
+          "term": "amigo"
+        },
+        "it": {
+          "term": "amico"
+        },
+        "zh": {
+          "term": "朋友",
+          "romanization": "péngyou"
+        },
+        "ja": {
+          "term": "ともだち",
+          "romanization": "tomodachi"
+        },
+        "ko": {
+          "term": "친구",
+          "romanization": "chingu"
+        },
+        "hi": {
+          "term": "दोस्त",
+          "romanization": "dost"
+        },
+        "tl": {
+          "term": "kaibigan"
+        },
+        "vi": {
+          "term": "bạn"
+        },
+        "ar": {
+          "term": "صديق",
+          "romanization": "sadiq"
+        },
+        "sw": {
+          "term": "rafiki"
+        },
+        "nl": {
+          "term": "vriend"
+        }
+      }
+    },
+    {
+      "concept_id": "C009",
+      "category": "People",
+      "concept_gloss": "child / kid",
+      "languages": {
+        "en": {
+          "term": "kid"
+        },
+        "es": {
+          "term": "niño"
+        },
+        "fr": {
+          "term": "enfant"
+        },
+        "de": {
+          "term": "Kind"
+        },
+        "pt": {
+          "term": "criança"
+        },
+        "it": {
+          "term": "bambino"
+        },
+        "zh": {
+          "term": "孩子",
+          "romanization": "háizi"
+        },
+        "ja": {
+          "term": "こども",
+          "romanization": "kodomo"
+        },
+        "ko": {
+          "term": "아이",
+          "romanization": "ai"
+        },
+        "hi": {
+          "term": "बच्चा",
+          "romanization": "bachcha"
+        },
+        "tl": {
+          "term": "bata"
+        },
+        "vi": {
+          "term": "trẻ em"
+        },
+        "ar": {
+          "term": "طفل",
+          "romanization": "tifl"
+        },
+        "sw": {
+          "term": "mtoto"
+        },
+        "nl": {
+          "term": "kind"
+        }
+      }
+    },
+    {
+      "concept_id": "C010",
+      "category": "People",
+      "concept_gloss": "teacher",
+      "languages": {
+        "en": {
+          "term": "teacher"
+        },
+        "es": {
+          "term": "maestra"
+        },
+        "fr": {
+          "term": "maîtresse"
+        },
+        "de": {
+          "term": "Lehrer"
+        },
+        "pt": {
+          "term": "professora"
+        },
+        "it": {
+          "term": "maestra"
+        },
+        "zh": {
+          "term": "老师",
+          "romanization": "lǎoshī"
+        },
+        "ja": {
+          "term": "せんせい",
+          "romanization": "sensei"
+        },
+        "ko": {
+          "term": "선생님",
+          "romanization": "seonsaengnim"
+        },
+        "hi": {
+          "term": "शिक्षक",
+          "romanization": "shikshak"
+        },
+        "tl": {
+          "term": "guro"
+        },
+        "vi": {
+          "term": "cô giáo"
+        },
+        "ar": {
+          "term": "معلمة",
+          "romanization": "mu'allima"
+        },
+        "sw": {
+          "term": "mwalimu"
+        },
+        "nl": {
+          "term": "juf"
+        }
+      }
+    },
+    {
+      "concept_id": "C011",
+      "category": "Food & Drink",
+      "concept_gloss": "water",
+      "languages": {
+        "en": {
+          "term": "water"
+        },
+        "es": {
+          "term": "agua"
+        },
+        "fr": {
+          "term": "eau"
+        },
+        "de": {
+          "term": "Wasser"
+        },
+        "pt": {
+          "term": "água"
+        },
+        "it": {
+          "term": "acqua"
+        },
+        "zh": {
+          "term": "水",
+          "romanization": "shuǐ"
+        },
+        "ja": {
+          "term": "みず",
+          "romanization": "mizu"
+        },
+        "ko": {
+          "term": "물",
+          "romanization": "mul"
+        },
+        "hi": {
+          "term": "पानी",
+          "romanization": "paani"
+        },
+        "tl": {
+          "term": "tubig"
+        },
+        "vi": {
+          "term": "nước"
+        },
+        "ar": {
+          "term": "ماء",
+          "romanization": "ma'"
+        },
+        "sw": {
+          "term": "maji"
+        },
+        "nl": {
+          "term": "water"
+        }
+      }
+    },
+    {
+      "concept_id": "C012",
+      "category": "Food & Drink",
+      "concept_gloss": "milk",
+      "languages": {
+        "en": {
+          "term": "milk"
+        },
+        "es": {
+          "term": "leche"
+        },
+        "fr": {
+          "term": "lait"
+        },
+        "de": {
+          "term": "Milch"
+        },
+        "pt": {
+          "term": "leite"
+        },
+        "it": {
+          "term": "latte"
+        },
+        "zh": {
+          "term": "牛奶",
+          "romanization": "niúnǎi"
+        },
+        "ja": {
+          "term": "ぎゅうにゅう",
+          "romanization": "gyūnyū"
+        },
+        "ko": {
+          "term": "우유",
+          "romanization": "uyu"
+        },
+        "hi": {
+          "term": "दूध",
+          "romanization": "doodh"
+        },
+        "tl": {
+          "term": "gatas"
+        },
+        "vi": {
+          "term": "sữa"
+        },
+        "ar": {
+          "term": "حليب",
+          "romanization": "halib"
+        },
+        "sw": {
+          "term": "maziwa"
+        },
+        "nl": {
+          "term": "melk"
+        }
+      }
+    },
+    {
+      "concept_id": "C013",
+      "category": "Food & Drink",
+      "concept_gloss": "banana",
+      "languages": {
+        "en": {
+          "term": "banana"
+        },
+        "es": {
+          "term": "plátano"
+        },
+        "fr": {
+          "term": "banane"
+        },
+        "de": {
+          "term": "Banane"
+        },
+        "pt": {
+          "term": "banana"
+        },
+        "it": {
+          "term": "banana"
+        },
+        "zh": {
+          "term": "香蕉",
+          "romanization": "xiāngjiāo"
+        },
+        "ja": {
+          "term": "バナナ",
+          "romanization": "banana"
+        },
+        "ko": {
+          "term": "바나나",
+          "romanization": "banana"
+        },
+        "hi": {
+          "term": "केला",
+          "romanization": "kela"
+        },
+        "tl": {
+          "term": "saging"
+        },
+        "vi": {
+          "term": "chuối"
+        },
+        "ar": {
+          "term": "موز",
+          "romanization": "mawz"
+        },
+        "sw": {
+          "term": "ndizi"
+        },
+        "nl": {
+          "term": "banaan"
+        }
+      }
+    },
+    {
+      "concept_id": "C014",
+      "category": "Food & Drink",
+      "concept_gloss": "apple",
+      "languages": {
+        "en": {
+          "term": "apple"
+        },
+        "es": {
+          "term": "manzana"
+        },
+        "fr": {
+          "term": "pomme"
+        },
+        "de": {
+          "term": "Apfel"
+        },
+        "pt": {
+          "term": "maçã"
+        },
+        "it": {
+          "term": "mela"
+        },
+        "zh": {
+          "term": "苹果",
+          "romanization": "píngguǒ"
+        },
+        "ja": {
+          "term": "りんご",
+          "romanization": "ringo"
+        },
+        "ko": {
+          "term": "사과",
+          "romanization": "sagwa"
+        },
+        "hi": {
+          "term": "सेब",
+          "romanization": "seb"
+        },
+        "tl": {
+          "term": "mansanas"
+        },
+        "vi": {
+          "term": "táo"
+        },
+        "ar": {
+          "term": "تفاحة",
+          "romanization": "tuffaha"
+        },
+        "sw": {
+          "term": "tufaha"
+        },
+        "nl": {
+          "term": "appel"
+        }
+      }
+    },
+    {
+      "concept_id": "C015",
+      "category": "Food & Drink",
+      "concept_gloss": "bread",
+      "languages": {
+        "en": {
+          "term": "bread"
+        },
+        "es": {
+          "term": "pan"
+        },
+        "fr": {
+          "term": "pain"
+        },
+        "de": {
+          "term": "Brot"
+        },
+        "pt": {
+          "term": "pão"
+        },
+        "it": {
+          "term": "pane"
+        },
+        "zh": {
+          "term": "面包",
+          "romanization": "miànbāo"
+        },
+        "ja": {
+          "term": "パン",
+          "romanization": "pan"
+        },
+        "ko": {
+          "term": "빵",
+          "romanization": "ppang"
+        },
+        "hi": {
+          "term": "रोटी",
+          "romanization": "roti"
+        },
+        "tl": {
+          "term": "tinapay"
+        },
+        "vi": {
+          "term": "bánh mì"
+        },
+        "ar": {
+          "term": "خبز",
+          "romanization": "khubz"
+        },
+        "sw": {
+          "term": "mkate"
+        },
+        "nl": {
+          "term": "brood"
+        }
+      }
+    },
+    {
+      "concept_id": "C016",
+      "category": "Food & Drink",
+      "concept_gloss": "rice",
+      "languages": {
+        "en": {
+          "term": "rice"
+        },
+        "es": {
+          "term": "arroz"
+        },
+        "fr": {
+          "term": "riz"
+        },
+        "de": {
+          "term": "Reis"
+        },
+        "pt": {
+          "term": "arroz"
+        },
+        "it": {
+          "term": "riso"
+        },
+        "zh": {
+          "term": "米饭",
+          "romanization": "mǐfàn"
+        },
+        "ja": {
+          "term": "ごはん",
+          "romanization": "gohan"
+        },
+        "ko": {
+          "term": "밥",
+          "romanization": "bap"
+        },
+        "hi": {
+          "term": "चावल",
+          "romanization": "chawal"
+        },
+        "tl": {
+          "term": "kanin"
+        },
+        "vi": {
+          "term": "cơm"
+        },
+        "ar": {
+          "term": "أرز",
+          "romanization": "aruzz"
+        },
+        "sw": {
+          "term": "wali"
+        },
+        "nl": {
+          "term": "rijst"
+        }
+      }
+    },
+    {
+      "concept_id": "C017",
+      "category": "Food & Drink",
+      "concept_gloss": "cookie / biscuit",
+      "languages": {
+        "en": {
+          "term": "cookie"
+        },
+        "es": {
+          "term": "galleta"
+        },
+        "fr": {
+          "term": "biscuit"
+        },
+        "de": {
+          "term": "Keks"
+        },
+        "pt": {
+          "term": "biscoito"
+        },
+        "it": {
+          "term": "biscotto"
+        },
+        "zh": {
+          "term": "饼干",
+          "romanization": "bǐnggān"
+        },
+        "ja": {
+          "term": "クッキー",
+          "romanization": "kukkī"
+        },
+        "ko": {
+          "term": "과자",
+          "romanization": "gwaja"
+        },
+        "hi": {
+          "term": "बिस्कुट",
+          "romanization": "biskut"
+        },
+        "tl": {
+          "term": "biskwit"
+        },
+        "vi": {
+          "term": "bánh quy"
+        },
+        "ar": {
+          "term": "بسكويت",
+          "romanization": "baskawit"
+        },
+        "sw": {
+          "term": "biskuti"
+        },
+        "nl": {
+          "term": "koekje"
+        }
+      }
+    },
+    {
+      "concept_id": "C018",
+      "category": "Food & Drink",
+      "concept_gloss": "cheese",
+      "languages": {
+        "en": {
+          "term": "cheese"
+        },
+        "es": {
+          "term": "queso"
+        },
+        "fr": {
+          "term": "fromage"
+        },
+        "de": {
+          "term": "Käse"
+        },
+        "pt": {
+          "term": "queijo"
+        },
+        "it": {
+          "term": "formaggio"
+        },
+        "zh": {
+          "term": "奶酪",
+          "romanization": "nǎilào"
+        },
+        "ja": {
+          "term": "チーズ",
+          "romanization": "chīzu"
+        },
+        "ko": {
+          "term": "치즈",
+          "romanization": "chijeu"
+        },
+        "hi": {
+          "term": "पनीर",
+          "romanization": "paneer"
+        },
+        "tl": {
+          "term": "keso"
+        },
+        "vi": {
+          "term": "phô mai"
+        },
+        "ar": {
+          "term": "جبن",
+          "romanization": "jubn"
+        },
+        "sw": {
+          "term": "jibini"
+        },
+        "nl": {
+          "term": "kaas"
+        }
+      }
+    },
+    {
+      "concept_id": "C019",
+      "category": "Food & Drink",
+      "concept_gloss": "egg",
+      "languages": {
+        "en": {
+          "term": "egg"
+        },
+        "es": {
+          "term": "huevo"
+        },
+        "fr": {
+          "term": "œuf"
+        },
+        "de": {
+          "term": "Ei"
+        },
+        "pt": {
+          "term": "ovo"
+        },
+        "it": {
+          "term": "uovo"
+        },
+        "zh": {
+          "term": "鸡蛋",
+          "romanization": "jīdàn"
+        },
+        "ja": {
+          "term": "たまご",
+          "romanization": "tamago"
+        },
+        "ko": {
+          "term": "계란",
+          "romanization": "gyeran"
+        },
+        "hi": {
+          "term": "अंडा",
+          "romanization": "anda"
+        },
+        "tl": {
+          "term": "itlog"
+        },
+        "vi": {
+          "term": "trứng"
+        },
+        "ar": {
+          "term": "بيض",
+          "romanization": "bayd"
+        },
+        "sw": {
+          "term": "yai"
+        },
+        "nl": {
+          "term": "ei"
+        }
+      }
+    },
+    {
+      "concept_id": "C020",
+      "category": "Food & Drink",
+      "concept_gloss": "juice",
+      "languages": {
+        "en": {
+          "term": "juice"
+        },
+        "es": {
+          "term": "jugo"
+        },
+        "fr": {
+          "term": "jus"
+        },
+        "de": {
+          "term": "Saft"
+        },
+        "pt": {
+          "term": "suco"
+        },
+        "it": {
+          "term": "succo"
+        },
+        "zh": {
+          "term": "果汁",
+          "romanization": "guǒzhī"
+        },
+        "ja": {
+          "term": "ジュース",
+          "romanization": "jūsu"
+        },
+        "ko": {
+          "term": "주스",
+          "romanization": "juseu"
+        },
+        "hi": {
+          "term": "जूस",
+          "romanization": "joos"
+        },
+        "tl": {
+          "term": "katas"
+        },
+        "vi": {
+          "term": "nước ép"
+        },
+        "ar": {
+          "term": "عصير",
+          "romanization": "asir"
+        },
+        "sw": {
+          "term": "juisi"
+        },
+        "nl": {
+          "term": "sap"
+        }
+      }
+    },
+    {
+      "concept_id": "C021",
+      "category": "Animals",
+      "concept_gloss": "dog",
+      "languages": {
+        "en": {
+          "term": "dog"
+        },
+        "es": {
+          "term": "perro"
+        },
+        "fr": {
+          "term": "chien"
+        },
+        "de": {
+          "term": "Hund"
+        },
+        "pt": {
+          "term": "cachorro"
+        },
+        "it": {
+          "term": "cane"
+        },
+        "zh": {
+          "term": "狗狗",
+          "romanization": "gǒugou"
+        },
+        "ja": {
+          "term": "いぬ",
+          "romanization": "inu"
+        },
+        "ko": {
+          "term": "강아지",
+          "romanization": "gangaji"
+        },
+        "hi": {
+          "term": "कुत्ता",
+          "romanization": "kutta"
+        },
+        "tl": {
+          "term": "aso"
+        },
+        "vi": {
+          "term": "chó"
+        },
+        "ar": {
+          "term": "كلب",
+          "romanization": "kalb"
+        },
+        "sw": {
+          "term": "mbwa"
+        },
+        "nl": {
+          "term": "hond"
+        }
+      }
+    },
+    {
+      "concept_id": "C022",
+      "category": "Animals",
+      "concept_gloss": "cat",
+      "languages": {
+        "en": {
+          "term": "cat"
+        },
+        "es": {
+          "term": "gato"
+        },
+        "fr": {
+          "term": "chat"
+        },
+        "de": {
+          "term": "Katze"
+        },
+        "pt": {
+          "term": "gato"
+        },
+        "it": {
+          "term": "gatto"
+        },
+        "zh": {
+          "term": "猫咪",
+          "romanization": "māomī"
+        },
+        "ja": {
+          "term": "ねこ",
+          "romanization": "neko"
+        },
+        "ko": {
+          "term": "고양이",
+          "romanization": "goyangi"
+        },
+        "hi": {
+          "term": "बिल्ली",
+          "romanization": "billi"
+        },
+        "tl": {
+          "term": "pusa"
+        },
+        "vi": {
+          "term": "mèo"
+        },
+        "ar": {
+          "term": "قطة",
+          "romanization": "qitta"
+        },
+        "sw": {
+          "term": "paka"
+        },
+        "nl": {
+          "term": "poes"
+        }
+      }
+    },
+    {
+      "concept_id": "C023",
+      "category": "Animals",
+      "concept_gloss": "bird",
+      "languages": {
+        "en": {
+          "term": "bird"
+        },
+        "es": {
+          "term": "pájaro"
+        },
+        "fr": {
+          "term": "oiseau"
+        },
+        "de": {
+          "term": "Vogel"
+        },
+        "pt": {
+          "term": "pássaro"
+        },
+        "it": {
+          "term": "uccello"
+        },
+        "zh": {
+          "term": "小鸟",
+          "romanization": "xiǎoniǎo"
+        },
+        "ja": {
+          "term": "とり",
+          "romanization": "tori"
+        },
+        "ko": {
+          "term": "새",
+          "romanization": "sae"
+        },
+        "hi": {
+          "term": "चिड़िया",
+          "romanization": "chidiya"
+        },
+        "tl": {
+          "term": "ibon"
+        },
+        "vi": {
+          "term": "chim"
+        },
+        "ar": {
+          "term": "عصفور",
+          "romanization": "usfur"
+        },
+        "sw": {
+          "term": "ndege"
+        },
+        "nl": {
+          "term": "vogel"
+        }
+      }
+    },
+    {
+      "concept_id": "C024",
+      "category": "Animals",
+      "concept_gloss": "fish",
+      "languages": {
+        "en": {
+          "term": "fish"
+        },
+        "es": {
+          "term": "pez"
+        },
+        "fr": {
+          "term": "poisson"
+        },
+        "de": {
+          "term": "Fisch"
+        },
+        "pt": {
+          "term": "peixe"
+        },
+        "it": {
+          "term": "pesce"
+        },
+        "zh": {
+          "term": "鱼",
+          "romanization": "yú"
+        },
+        "ja": {
+          "term": "さかな",
+          "romanization": "sakana"
+        },
+        "ko": {
+          "term": "물고기",
+          "romanization": "mulgogi"
+        },
+        "hi": {
+          "term": "मछली",
+          "romanization": "machhli"
+        },
+        "tl": {
+          "term": "isda"
+        },
+        "vi": {
+          "term": "cá"
+        },
+        "ar": {
+          "term": "سمكة",
+          "romanization": "samaka"
+        },
+        "sw": {
+          "term": "samaki"
+        },
+        "nl": {
+          "term": "vis"
+        }
+      }
+    },
+    {
+      "concept_id": "C025",
+      "category": "Animals",
+      "concept_gloss": "duck",
+      "languages": {
+        "en": {
+          "term": "duck"
+        },
+        "es": {
+          "term": "pato"
+        },
+        "fr": {
+          "term": "canard"
+        },
+        "de": {
+          "term": "Ente"
+        },
+        "pt": {
+          "term": "pato"
+        },
+        "it": {
+          "term": "anatra"
+        },
+        "zh": {
+          "term": "鸭子",
+          "romanization": "yāzi"
+        },
+        "ja": {
+          "term": "あひる",
+          "romanization": "ahiru"
+        },
+        "ko": {
+          "term": "오리",
+          "romanization": "ori"
+        },
+        "hi": {
+          "term": "बत्तख",
+          "romanization": "battakh"
+        },
+        "tl": {
+          "term": "pato"
+        },
+        "vi": {
+          "term": "vịt"
+        },
+        "ar": {
+          "term": "بطة",
+          "romanization": "batta"
+        },
+        "sw": {
+          "term": "bata"
+        },
+        "nl": {
+          "term": "eend"
+        }
+      }
+    },
+    {
+      "concept_id": "C026",
+      "category": "Animals",
+      "concept_gloss": "cow",
+      "languages": {
+        "en": {
+          "term": "cow"
+        },
+        "es": {
+          "term": "vaca"
+        },
+        "fr": {
+          "term": "vache"
+        },
+        "de": {
+          "term": "Kuh"
+        },
+        "pt": {
+          "term": "vaca"
+        },
+        "it": {
+          "term": "mucca"
+        },
+        "zh": {
+          "term": "奶牛",
+          "romanization": "nǎiniú"
+        },
+        "ja": {
+          "term": "うし",
+          "romanization": "ushi"
+        },
+        "ko": {
+          "term": "소",
+          "romanization": "so"
+        },
+        "hi": {
+          "term": "गाय",
+          "romanization": "gaay"
+        },
+        "tl": {
+          "term": "baka"
+        },
+        "vi": {
+          "term": "bò"
+        },
+        "ar": {
+          "term": "بقرة",
+          "romanization": "baqara"
+        },
+        "sw": {
+          "term": "ng'ombe"
+        },
+        "nl": {
+          "term": "koe"
+        }
+      }
+    },
+    {
+      "concept_id": "C027",
+      "category": "Animals",
+      "concept_gloss": "pig",
+      "languages": {
+        "en": {
+          "term": "pig"
+        },
+        "es": {
+          "term": "cerdo"
+        },
+        "fr": {
+          "term": "cochon"
+        },
+        "de": {
+          "term": "Schwein"
+        },
+        "pt": {
+          "term": "porco"
+        },
+        "it": {
+          "term": "maiale"
+        },
+        "zh": {
+          "term": "小猪",
+          "romanization": "xiǎozhū"
+        },
+        "ja": {
+          "term": "ぶた",
+          "romanization": "buta"
+        },
+        "ko": {
+          "term": "돼지",
+          "romanization": "dwaeji"
+        },
+        "hi": {
+          "term": "सूअर",
+          "romanization": "suar"
+        },
+        "tl": {
+          "term": "baboy"
+        },
+        "vi": {
+          "term": "lợn"
+        },
+        "ar": {
+          "term": "خنزير",
+          "romanization": "khinzir"
+        },
+        "sw": {
+          "term": "nguruwe"
+        },
+        "nl": {
+          "term": "varken"
+        }
+      }
+    },
+    {
+      "concept_id": "C028",
+      "category": "Animals",
+      "concept_gloss": "bear",
+      "languages": {
+        "en": {
+          "term": "bear"
+        },
+        "es": {
+          "term": "oso"
+        },
+        "fr": {
+          "term": "ours"
+        },
+        "de": {
+          "term": "Bär"
+        },
+        "pt": {
+          "term": "urso"
+        },
+        "it": {
+          "term": "orso"
+        },
+        "zh": {
+          "term": "熊",
+          "romanization": "xióng"
+        },
+        "ja": {
+          "term": "くま",
+          "romanization": "kuma"
+        },
+        "ko": {
+          "term": "곰",
+          "romanization": "gom"
+        },
+        "hi": {
+          "term": "भालू",
+          "romanization": "bhalu"
+        },
+        "tl": {
+          "term": "oso"
+        },
+        "vi": {
+          "term": "gấu"
+        },
+        "ar": {
+          "term": "دب",
+          "romanization": "dubb"
+        },
+        "sw": {
+          "term": "dubu"
+        },
+        "nl": {
+          "term": "beer"
+        }
+      }
+    },
+    {
+      "concept_id": "C029",
+      "category": "Animals",
+      "concept_gloss": "rabbit / bunny",
+      "languages": {
+        "en": {
+          "term": "bunny"
+        },
+        "es": {
+          "term": "conejo"
+        },
+        "fr": {
+          "term": "lapin"
+        },
+        "de": {
+          "term": "Hase"
+        },
+        "pt": {
+          "term": "coelho"
+        },
+        "it": {
+          "term": "coniglio"
+        },
+        "zh": {
+          "term": "兔子",
+          "romanization": "tùzi"
+        },
+        "ja": {
+          "term": "うさぎ",
+          "romanization": "usagi"
+        },
+        "ko": {
+          "term": "토끼",
+          "romanization": "tokki"
+        },
+        "hi": {
+          "term": "खरगोश",
+          "romanization": "khargosh"
+        },
+        "tl": {
+          "term": "kuneho"
+        },
+        "vi": {
+          "term": "thỏ"
+        },
+        "ar": {
+          "term": "أرنب",
+          "romanization": "arnab"
+        },
+        "sw": {
+          "term": "sungura"
+        },
+        "nl": {
+          "term": "konijn"
+        }
+      }
+    },
+    {
+      "concept_id": "C030",
+      "category": "Animals",
+      "concept_gloss": "butterfly",
+      "languages": {
+        "en": {
+          "term": "butterfly"
+        },
+        "es": {
+          "term": "mariposa"
+        },
+        "fr": {
+          "term": "papillon"
+        },
+        "de": {
+          "term": "Schmetterling"
+        },
+        "pt": {
+          "term": "borboleta"
+        },
+        "it": {
+          "term": "farfalla"
+        },
+        "zh": {
+          "term": "蝴蝶",
+          "romanization": "húdié"
+        },
+        "ja": {
+          "term": "ちょうちょ",
+          "romanization": "chōcho"
+        },
+        "ko": {
+          "term": "나비",
+          "romanization": "nabi"
+        },
+        "hi": {
+          "term": "तितली",
+          "romanization": "titli"
+        },
+        "tl": {
+          "term": "paruparo"
+        },
+        "vi": {
+          "term": "bướm"
+        },
+        "ar": {
+          "term": "فراشة",
+          "romanization": "farasha"
+        },
+        "sw": {
+          "term": "kipepeo"
+        },
+        "nl": {
+          "term": "vlinder"
+        }
+      }
+    },
+    {
+      "concept_id": "C031",
+      "category": "Nature",
+      "concept_gloss": "sun",
+      "languages": {
+        "en": {
+          "term": "sun"
+        },
+        "es": {
+          "term": "sol"
+        },
+        "fr": {
+          "term": "soleil"
+        },
+        "de": {
+          "term": "Sonne"
+        },
+        "pt": {
+          "term": "sol"
+        },
+        "it": {
+          "term": "sole"
+        },
+        "zh": {
+          "term": "太阳",
+          "romanization": "tàiyáng"
+        },
+        "ja": {
+          "term": "たいよう",
+          "romanization": "taiyō"
+        },
+        "ko": {
+          "term": "해",
+          "romanization": "hae"
+        },
+        "hi": {
+          "term": "सूरज",
+          "romanization": "sooraj"
+        },
+        "tl": {
+          "term": "araw"
+        },
+        "vi": {
+          "term": "mặt trời"
+        },
+        "ar": {
+          "term": "شمس",
+          "romanization": "shams"
+        },
+        "sw": {
+          "term": "jua"
+        },
+        "nl": {
+          "term": "zon"
+        }
+      }
+    },
+    {
+      "concept_id": "C032",
+      "category": "Nature",
+      "concept_gloss": "moon",
+      "languages": {
+        "en": {
+          "term": "moon"
+        },
+        "es": {
+          "term": "luna"
+        },
+        "fr": {
+          "term": "lune"
+        },
+        "de": {
+          "term": "Mond"
+        },
+        "pt": {
+          "term": "lua"
+        },
+        "it": {
+          "term": "luna"
+        },
+        "zh": {
+          "term": "月亮",
+          "romanization": "yuèliang"
+        },
+        "ja": {
+          "term": "つき",
+          "romanization": "tsuki"
+        },
+        "ko": {
+          "term": "달",
+          "romanization": "dal"
+        },
+        "hi": {
+          "term": "चाँद",
+          "romanization": "chaand"
+        },
+        "tl": {
+          "term": "buwan"
+        },
+        "vi": {
+          "term": "mặt trăng"
+        },
+        "ar": {
+          "term": "قمر",
+          "romanization": "qamar"
+        },
+        "sw": {
+          "term": "mwezi"
+        },
+        "nl": {
+          "term": "maan"
+        }
+      }
+    },
+    {
+      "concept_id": "C033",
+      "category": "Nature",
+      "concept_gloss": "star",
+      "languages": {
+        "en": {
+          "term": "star"
+        },
+        "es": {
+          "term": "estrella"
+        },
+        "fr": {
+          "term": "étoile"
+        },
+        "de": {
+          "term": "Stern"
+        },
+        "pt": {
+          "term": "estrela"
+        },
+        "it": {
+          "term": "stella"
+        },
+        "zh": {
+          "term": "星星",
+          "romanization": "xīngxing"
+        },
+        "ja": {
+          "term": "ほし",
+          "romanization": "hoshi"
+        },
+        "ko": {
+          "term": "별",
+          "romanization": "byeol"
+        },
+        "hi": {
+          "term": "तारा",
+          "romanization": "tara"
+        },
+        "tl": {
+          "term": "bituin"
+        },
+        "vi": {
+          "term": "ngôi sao"
+        },
+        "ar": {
+          "term": "نجمة",
+          "romanization": "najma"
+        },
+        "sw": {
+          "term": "nyota"
+        },
+        "nl": {
+          "term": "ster"
+        }
+      }
+    },
+    {
+      "concept_id": "C034",
+      "category": "Nature",
+      "concept_gloss": "rain",
+      "languages": {
+        "en": {
+          "term": "rain"
+        },
+        "es": {
+          "term": "lluvia"
+        },
+        "fr": {
+          "term": "pluie"
+        },
+        "de": {
+          "term": "Regen"
+        },
+        "pt": {
+          "term": "chuva"
+        },
+        "it": {
+          "term": "pioggia"
+        },
+        "zh": {
+          "term": "雨",
+          "romanization": "yǔ"
+        },
+        "ja": {
+          "term": "あめ",
+          "romanization": "ame"
+        },
+        "ko": {
+          "term": "비",
+          "romanization": "bi"
+        },
+        "hi": {
+          "term": "बारिश",
+          "romanization": "baarish"
+        },
+        "tl": {
+          "term": "ulan"
+        },
+        "vi": {
+          "term": "mưa"
+        },
+        "ar": {
+          "term": "مطر",
+          "romanization": "matar"
+        },
+        "sw": {
+          "term": "mvua"
+        },
+        "nl": {
+          "term": "regen"
+        }
+      }
+    },
+    {
+      "concept_id": "C035",
+      "category": "Nature",
+      "concept_gloss": "tree",
+      "languages": {
+        "en": {
+          "term": "tree"
+        },
+        "es": {
+          "term": "árbol"
+        },
+        "fr": {
+          "term": "arbre"
+        },
+        "de": {
+          "term": "Baum"
+        },
+        "pt": {
+          "term": "árvore"
+        },
+        "it": {
+          "term": "albero"
+        },
+        "zh": {
+          "term": "树",
+          "romanization": "shù"
+        },
+        "ja": {
+          "term": "き",
+          "romanization": "ki"
+        },
+        "ko": {
+          "term": "나무",
+          "romanization": "namu"
+        },
+        "hi": {
+          "term": "पेड़",
+          "romanization": "ped"
+        },
+        "tl": {
+          "term": "puno"
+        },
+        "vi": {
+          "term": "cây"
+        },
+        "ar": {
+          "term": "شجرة",
+          "romanization": "shajara"
+        },
+        "sw": {
+          "term": "mti"
+        },
+        "nl": {
+          "term": "boom"
+        }
+      }
+    },
+    {
+      "concept_id": "C036",
+      "category": "Nature",
+      "concept_gloss": "flower",
+      "languages": {
+        "en": {
+          "term": "flower"
+        },
+        "es": {
+          "term": "flor"
+        },
+        "fr": {
+          "term": "fleur"
+        },
+        "de": {
+          "term": "Blume"
+        },
+        "pt": {
+          "term": "flor"
+        },
+        "it": {
+          "term": "fiore"
+        },
+        "zh": {
+          "term": "花",
+          "romanization": "huā"
+        },
+        "ja": {
+          "term": "はな",
+          "romanization": "hana"
+        },
+        "ko": {
+          "term": "꽃",
+          "romanization": "kkot"
+        },
+        "hi": {
+          "term": "फूल",
+          "romanization": "phool"
+        },
+        "tl": {
+          "term": "bulaklak"
+        },
+        "vi": {
+          "term": "hoa"
+        },
+        "ar": {
+          "term": "زهرة",
+          "romanization": "zahra"
+        },
+        "sw": {
+          "term": "ua"
+        },
+        "nl": {
+          "term": "bloem"
+        }
+      }
+    },
+    {
+      "concept_id": "C037",
+      "category": "Nature",
+      "concept_gloss": "sky",
+      "languages": {
+        "en": {
+          "term": "sky"
+        },
+        "es": {
+          "term": "cielo"
+        },
+        "fr": {
+          "term": "ciel"
+        },
+        "de": {
+          "term": "Himmel"
+        },
+        "pt": {
+          "term": "céu"
+        },
+        "it": {
+          "term": "cielo"
+        },
+        "zh": {
+          "term": "天空",
+          "romanization": "tiānkōng"
+        },
+        "ja": {
+          "term": "そら",
+          "romanization": "sora"
+        },
+        "ko": {
+          "term": "하늘",
+          "romanization": "haneul"
+        },
+        "hi": {
+          "term": "आसमान",
+          "romanization": "aasmaan"
+        },
+        "tl": {
+          "term": "langit"
+        },
+        "vi": {
+          "term": "bầu trời"
+        },
+        "ar": {
+          "term": "سماء",
+          "romanization": "sama'"
+        },
+        "sw": {
+          "term": "anga"
+        },
+        "nl": {
+          "term": "lucht"
+        }
+      }
+    },
+    {
+      "concept_id": "C038",
+      "category": "Nature",
+      "concept_gloss": "cloud",
+      "languages": {
+        "en": {
+          "term": "cloud"
+        },
+        "es": {
+          "term": "nube"
+        },
+        "fr": {
+          "term": "nuage"
+        },
+        "de": {
+          "term": "Wolke"
+        },
+        "pt": {
+          "term": "nuvem"
+        },
+        "it": {
+          "term": "nuvola"
+        },
+        "zh": {
+          "term": "云",
+          "romanization": "yún"
+        },
+        "ja": {
+          "term": "くも",
+          "romanization": "kumo"
+        },
+        "ko": {
+          "term": "구름",
+          "romanization": "gureum"
+        },
+        "hi": {
+          "term": "बादल",
+          "romanization": "baadal"
+        },
+        "tl": {
+          "term": "ulap"
+        },
+        "vi": {
+          "term": "mây"
+        },
+        "ar": {
+          "term": "سحابة",
+          "romanization": "sahaba"
+        },
+        "sw": {
+          "term": "wingu"
+        },
+        "nl": {
+          "term": "wolk"
+        }
+      }
+    },
+    {
+      "concept_id": "C039",
+      "category": "Nature",
+      "concept_gloss": "wind",
+      "languages": {
+        "en": {
+          "term": "wind"
+        },
+        "es": {
+          "term": "viento"
+        },
+        "fr": {
+          "term": "vent"
+        },
+        "de": {
+          "term": "Wind"
+        },
+        "pt": {
+          "term": "vento"
+        },
+        "it": {
+          "term": "vento"
+        },
+        "zh": {
+          "term": "风",
+          "romanization": "fēng"
+        },
+        "ja": {
+          "term": "かぜ",
+          "romanization": "kaze"
+        },
+        "ko": {
+          "term": "바람",
+          "romanization": "baram"
+        },
+        "hi": {
+          "term": "हवा",
+          "romanization": "hawa"
+        },
+        "tl": {
+          "term": "hangin"
+        },
+        "vi": {
+          "term": "gió"
+        },
+        "ar": {
+          "term": "ريح",
+          "romanization": "rih"
+        },
+        "sw": {
+          "term": "upepo"
+        },
+        "nl": {
+          "term": "wind"
+        }
+      }
+    },
+    {
+      "concept_id": "C040",
+      "category": "Nature",
+      "concept_gloss": "snow",
+      "languages": {
+        "en": {
+          "term": "snow"
+        },
+        "es": {
+          "term": "nieve"
+        },
+        "fr": {
+          "term": "neige"
+        },
+        "de": {
+          "term": "Schnee"
+        },
+        "pt": {
+          "term": "neve"
+        },
+        "it": {
+          "term": "neve"
+        },
+        "zh": {
+          "term": "雪",
+          "romanization": "xuě"
+        },
+        "ja": {
+          "term": "ゆき",
+          "romanization": "yuki"
+        },
+        "ko": {
+          "term": "눈",
+          "romanization": "nun"
+        },
+        "hi": {
+          "term": "बर्फ़",
+          "romanization": "barf"
+        },
+        "tl": {
+          "term": "niyebe"
+        },
+        "vi": {
+          "term": "tuyết"
+        },
+        "ar": {
+          "term": "ثلج",
+          "romanization": "thalj"
+        },
+        "sw": {
+          "term": "theluji"
+        },
+        "nl": {
+          "term": "sneeuw"
+        }
+      }
+    },
+    {
+      "concept_id": "C041",
+      "category": "Daily Routines",
+      "concept_gloss": "bath",
+      "languages": {
+        "en": {
+          "term": "bath"
+        },
+        "es": {
+          "term": "baño"
+        },
+        "fr": {
+          "term": "bain"
+        },
+        "de": {
+          "term": "Bad"
+        },
+        "pt": {
+          "term": "banho"
+        },
+        "it": {
+          "term": "bagnetto"
+        },
+        "zh": {
+          "term": "洗澡",
+          "romanization": "xǐzǎo"
+        },
+        "ja": {
+          "term": "おふろ",
+          "romanization": "ofuro"
+        },
+        "ko": {
+          "term": "목욕",
+          "romanization": "mogyok"
+        },
+        "hi": {
+          "term": "नहाना",
+          "romanization": "nahana"
+        },
+        "tl": {
+          "term": "ligo"
+        },
+        "vi": {
+          "term": "tắm"
+        },
+        "ar": {
+          "term": "حمام",
+          "romanization": "hammam"
+        },
+        "sw": {
+          "term": "kuoga"
+        },
+        "nl": {
+          "term": "bad"
+        }
+      }
+    },
+    {
+      "concept_id": "C042",
+      "category": "Daily Routines",
+      "concept_gloss": "bed",
+      "languages": {
+        "en": {
+          "term": "bed"
+        },
+        "es": {
+          "term": "cama"
+        },
+        "fr": {
+          "term": "lit"
+        },
+        "de": {
+          "term": "Bett"
+        },
+        "pt": {
+          "term": "cama"
+        },
+        "it": {
+          "term": "letto"
+        },
+        "zh": {
+          "term": "床",
+          "romanization": "chuáng"
+        },
+        "ja": {
+          "term": "ベッド",
+          "romanization": "beddo"
+        },
+        "ko": {
+          "term": "침대",
+          "romanization": "chimdae"
+        },
+        "hi": {
+          "term": "बिस्तर",
+          "romanization": "bistar"
+        },
+        "tl": {
+          "term": "kama"
+        },
+        "vi": {
+          "term": "giường"
+        },
+        "ar": {
+          "term": "سرير",
+          "romanization": "sarir"
+        },
+        "sw": {
+          "term": "kitanda"
+        },
+        "nl": {
+          "term": "bed"
+        }
+      }
+    },
+    {
+      "concept_id": "C043",
+      "category": "Daily Routines",
+      "concept_gloss": "diaper / nappy",
+      "languages": {
+        "en": {
+          "term": "diaper"
+        },
+        "es": {
+          "term": "pañal"
+        },
+        "fr": {
+          "term": "couche"
+        },
+        "de": {
+          "term": "Windel"
+        },
+        "pt": {
+          "term": "fralda"
+        },
+        "it": {
+          "term": "pannolino"
+        },
+        "zh": {
+          "term": "尿布",
+          "romanization": "niàobù"
+        },
+        "ja": {
+          "term": "おむつ",
+          "romanization": "omutsu"
+        },
+        "ko": {
+          "term": "기저귀",
+          "romanization": "gijeogwi"
+        },
+        "hi": {
+          "term": "डायपर",
+          "romanization": "daaypar"
+        },
+        "tl": {
+          "term": "lampin"
+        },
+        "vi": {
+          "term": "tã"
+        },
+        "ar": {
+          "term": "حفاضة",
+          "romanization": "hifada"
+        },
+        "sw": {
+          "term": "nepi"
+        },
+        "nl": {
+          "term": "luier"
+        }
+      }
+    },
+    {
+      "concept_id": "C044",
+      "category": "Daily Routines",
+      "concept_gloss": "bottle",
+      "languages": {
+        "en": {
+          "term": "bottle"
+        },
+        "es": {
+          "term": "biberón"
+        },
+        "fr": {
+          "term": "biberon"
+        },
+        "de": {
+          "term": "Flasche"
+        },
+        "pt": {
+          "term": "mamadeira"
+        },
+        "it": {
+          "term": "biberon"
+        },
+        "zh": {
+          "term": "奶瓶",
+          "romanization": "nǎipíng"
+        },
+        "ja": {
+          "term": "ほにゅうびん",
+          "romanization": "honyūbin"
+        },
+        "ko": {
+          "term": "젖병",
+          "romanization": "jeotbyeong"
+        },
+        "hi": {
+          "term": "बोतल",
+          "romanization": "botal"
+        },
+        "tl": {
+          "term": "bote"
+        },
+        "vi": {
+          "term": "bình sữa"
+        },
+        "ar": {
+          "term": "رضاعة",
+          "romanization": "radda'a"
+        },
+        "sw": {
+          "term": "chupa"
+        },
+        "nl": {
+          "term": "fles"
+        }
+      }
+    },
+    {
+      "concept_id": "C045",
+      "category": "Daily Routines",
+      "concept_gloss": "spoon",
+      "languages": {
+        "en": {
+          "term": "spoon"
+        },
+        "es": {
+          "term": "cuchara"
+        },
+        "fr": {
+          "term": "cuillère"
+        },
+        "de": {
+          "term": "Löffel"
+        },
+        "pt": {
+          "term": "colher"
+        },
+        "it": {
+          "term": "cucchiaio"
+        },
+        "zh": {
+          "term": "勺子",
+          "romanization": "sháozi"
+        },
+        "ja": {
+          "term": "スプーン",
+          "romanization": "supūn"
+        },
+        "ko": {
+          "term": "숟가락",
+          "romanization": "sutgarak"
+        },
+        "hi": {
+          "term": "चम्मच",
+          "romanization": "chammach"
+        },
+        "tl": {
+          "term": "kutsara"
+        },
+        "vi": {
+          "term": "thìa"
+        },
+        "ar": {
+          "term": "ملعقة",
+          "romanization": "mil'aqa"
+        },
+        "sw": {
+          "term": "kijiko"
+        },
+        "nl": {
+          "term": "lepel"
+        }
+      }
+    },
+    {
+      "concept_id": "C046",
+      "category": "Daily Routines",
+      "concept_gloss": "cup",
+      "languages": {
+        "en": {
+          "term": "cup"
+        },
+        "es": {
+          "term": "taza"
+        },
+        "fr": {
+          "term": "tasse"
+        },
+        "de": {
+          "term": "Becher"
+        },
+        "pt": {
+          "term": "copo"
+        },
+        "it": {
+          "term": "tazza"
+        },
+        "zh": {
+          "term": "杯子",
+          "romanization": "bēizi"
+        },
+        "ja": {
+          "term": "コップ",
+          "romanization": "koppu"
+        },
+        "ko": {
+          "term": "컵",
+          "romanization": "keop"
+        },
+        "hi": {
+          "term": "कप",
+          "romanization": "kap"
+        },
+        "tl": {
+          "term": "tasa"
+        },
+        "vi": {
+          "term": "cốc"
+        },
+        "ar": {
+          "term": "كوب",
+          "romanization": "kub"
+        },
+        "sw": {
+          "term": "kikombe"
+        },
+        "nl": {
+          "term": "beker"
+        }
+      }
+    },
+    {
+      "concept_id": "C047",
+      "category": "Daily Routines",
+      "concept_gloss": "shoe",
+      "languages": {
+        "en": {
+          "term": "shoe"
+        },
+        "es": {
+          "term": "zapato"
+        },
+        "fr": {
+          "term": "chaussure"
+        },
+        "de": {
+          "term": "Schuh"
+        },
+        "pt": {
+          "term": "sapato"
+        },
+        "it": {
+          "term": "scarpa"
+        },
+        "zh": {
+          "term": "鞋子",
+          "romanization": "xiézi"
+        },
+        "ja": {
+          "term": "くつ",
+          "romanization": "kutsu"
+        },
+        "ko": {
+          "term": "신발",
+          "romanization": "sinbal"
+        },
+        "hi": {
+          "term": "जूता",
+          "romanization": "joota"
+        },
+        "tl": {
+          "term": "sapatos"
+        },
+        "vi": {
+          "term": "giày"
+        },
+        "ar": {
+          "term": "حذاء",
+          "romanization": "hidha'"
+        },
+        "sw": {
+          "term": "kiatu"
+        },
+        "nl": {
+          "term": "schoen"
+        }
+      }
+    },
+    {
+      "concept_id": "C048",
+      "category": "Daily Routines",
+      "concept_gloss": "hat",
+      "languages": {
+        "en": {
+          "term": "hat"
+        },
+        "es": {
+          "term": "sombrero"
+        },
+        "fr": {
+          "term": "chapeau"
+        },
+        "de": {
+          "term": "Mütze"
+        },
+        "pt": {
+          "term": "chapéu"
+        },
+        "it": {
+          "term": "cappello"
+        },
+        "zh": {
+          "term": "帽子",
+          "romanization": "màozi"
+        },
+        "ja": {
+          "term": "ぼうし",
+          "romanization": "bōshi"
+        },
+        "ko": {
+          "term": "모자",
+          "romanization": "moja"
+        },
+        "hi": {
+          "term": "टोपी",
+          "romanization": "topi"
+        },
+        "tl": {
+          "term": "sumbrero"
+        },
+        "vi": {
+          "term": "mũ"
+        },
+        "ar": {
+          "term": "قبعة",
+          "romanization": "qubba'a"
+        },
+        "sw": {
+          "term": "kofia"
+        },
+        "nl": {
+          "term": "muts"
+        }
+      }
+    },
+    {
+      "concept_id": "C049",
+      "category": "Daily Routines",
+      "concept_gloss": "soap",
+      "languages": {
+        "en": {
+          "term": "soap"
+        },
+        "es": {
+          "term": "jabón"
+        },
+        "fr": {
+          "term": "savon"
+        },
+        "de": {
+          "term": "Seife"
+        },
+        "pt": {
+          "term": "sabonete"
+        },
+        "it": {
+          "term": "sapone"
+        },
+        "zh": {
+          "term": "肥皂",
+          "romanization": "féizào"
+        },
+        "ja": {
+          "term": "せっけん",
+          "romanization": "sekken"
+        },
+        "ko": {
+          "term": "비누",
+          "romanization": "binu"
+        },
+        "hi": {
+          "term": "साबुन",
+          "romanization": "saabun"
+        },
+        "tl": {
+          "term": "sabon"
+        },
+        "vi": {
+          "term": "xà phòng"
+        },
+        "ar": {
+          "term": "صابون",
+          "romanization": "sabun"
+        },
+        "sw": {
+          "term": "sabuni"
+        },
+        "nl": {
+          "term": "zeep"
+        }
+      }
+    },
+    {
+      "concept_id": "C050",
+      "category": "Daily Routines",
+      "concept_gloss": "blanket",
+      "languages": {
+        "en": {
+          "term": "blanket"
+        },
+        "es": {
+          "term": "manta"
+        },
+        "fr": {
+          "term": "couverture"
+        },
+        "de": {
+          "term": "Decke"
+        },
+        "pt": {
+          "term": "cobertor"
+        },
+        "it": {
+          "term": "coperta"
+        },
+        "zh": {
+          "term": "毯子",
+          "romanization": "tǎnzi"
+        },
+        "ja": {
+          "term": "もうふ",
+          "romanization": "mōfu"
+        },
+        "ko": {
+          "term": "이불",
+          "romanization": "ibul"
+        },
+        "hi": {
+          "term": "कंबल",
+          "romanization": "kambal"
+        },
+        "tl": {
+          "term": "kumot"
+        },
+        "vi": {
+          "term": "chăn"
+        },
+        "ar": {
+          "term": "بطانية",
+          "romanization": "battaniyya"
+        },
+        "sw": {
+          "term": "blanketi"
+        },
+        "nl": {
+          "term": "deken"
+        }
+      }
+    },
+    {
+      "concept_id": "C051",
+      "category": "Action Words",
+      "concept_gloss": "eat",
+      "languages": {
+        "en": {
+          "term": "eat"
+        },
+        "es": {
+          "term": "comer"
+        },
+        "fr": {
+          "term": "manger"
+        },
+        "de": {
+          "term": "essen"
+        },
+        "pt": {
+          "term": "comer"
+        },
+        "it": {
+          "term": "mangiare"
+        },
+        "zh": {
+          "term": "吃",
+          "romanization": "chī"
+        },
+        "ja": {
+          "term": "たべる",
+          "romanization": "taberu"
+        },
+        "ko": {
+          "term": "먹다",
+          "romanization": "meokda"
+        },
+        "hi": {
+          "term": "खाना",
+          "romanization": "khaana"
+        },
+        "tl": {
+          "term": "kain"
+        },
+        "vi": {
+          "term": "ăn"
+        },
+        "ar": {
+          "term": "أكل",
+          "romanization": "akala"
+        },
+        "sw": {
+          "term": "kula"
+        },
+        "nl": {
+          "term": "eten"
+        }
+      }
+    },
+    {
+      "concept_id": "C052",
+      "category": "Action Words",
+      "concept_gloss": "drink",
+      "languages": {
+        "en": {
+          "term": "drink"
+        },
+        "es": {
+          "term": "beber"
+        },
+        "fr": {
+          "term": "boire"
+        },
+        "de": {
+          "term": "trinken"
+        },
+        "pt": {
+          "term": "beber"
+        },
+        "it": {
+          "term": "bere"
+        },
+        "zh": {
+          "term": "喝",
+          "romanization": "hē"
+        },
+        "ja": {
+          "term": "のむ",
+          "romanization": "nomu"
+        },
+        "ko": {
+          "term": "마시다",
+          "romanization": "masida"
+        },
+        "hi": {
+          "term": "पीना",
+          "romanization": "peena"
+        },
+        "tl": {
+          "term": "inom"
+        },
+        "vi": {
+          "term": "uống"
+        },
+        "ar": {
+          "term": "شرب",
+          "romanization": "shariba"
+        },
+        "sw": {
+          "term": "kunywa"
+        },
+        "nl": {
+          "term": "drinken"
+        }
+      }
+    },
+    {
+      "concept_id": "C053",
+      "category": "Action Words",
+      "concept_gloss": "sleep",
+      "languages": {
+        "en": {
+          "term": "sleep"
+        },
+        "es": {
+          "term": "dormir"
+        },
+        "fr": {
+          "term": "dormir"
+        },
+        "de": {
+          "term": "schlafen"
+        },
+        "pt": {
+          "term": "dormir"
+        },
+        "it": {
+          "term": "dormire"
+        },
+        "zh": {
+          "term": "睡觉",
+          "romanization": "shuìjiào"
+        },
+        "ja": {
+          "term": "ねる",
+          "romanization": "neru"
+        },
+        "ko": {
+          "term": "자다",
+          "romanization": "jada"
+        },
+        "hi": {
+          "term": "सोना",
+          "romanization": "sona"
+        },
+        "tl": {
+          "term": "tulog"
+        },
+        "vi": {
+          "term": "ngủ"
+        },
+        "ar": {
+          "term": "نوم",
+          "romanization": "nawm"
+        },
+        "sw": {
+          "term": "kulala"
+        },
+        "nl": {
+          "term": "slapen"
+        }
+      }
+    },
+    {
+      "concept_id": "C054",
+      "category": "Action Words",
+      "concept_gloss": "play",
+      "languages": {
+        "en": {
+          "term": "play"
+        },
+        "es": {
+          "term": "jugar"
+        },
+        "fr": {
+          "term": "jouer"
+        },
+        "de": {
+          "term": "spielen"
+        },
+        "pt": {
+          "term": "brincar"
+        },
+        "it": {
+          "term": "giocare"
+        },
+        "zh": {
+          "term": "玩",
+          "romanization": "wán"
+        },
+        "ja": {
+          "term": "あそぶ",
+          "romanization": "asobu"
+        },
+        "ko": {
+          "term": "놀다",
+          "romanization": "nolda"
+        },
+        "hi": {
+          "term": "खेलना",
+          "romanization": "khelna"
+        },
+        "tl": {
+          "term": "laro"
+        },
+        "vi": {
+          "term": "chơi"
+        },
+        "ar": {
+          "term": "لعب",
+          "romanization": "la'iba"
+        },
+        "sw": {
+          "term": "kucheza"
+        },
+        "nl": {
+          "term": "spelen"
+        }
+      }
+    },
+    {
+      "concept_id": "C055",
+      "category": "Action Words",
+      "concept_gloss": "go",
+      "languages": {
+        "en": {
+          "term": "go"
+        },
+        "es": {
+          "term": "ir"
+        },
+        "fr": {
+          "term": "aller"
+        },
+        "de": {
+          "term": "gehen"
+        },
+        "pt": {
+          "term": "ir"
+        },
+        "it": {
+          "term": "andare"
+        },
+        "zh": {
+          "term": "走",
+          "romanization": "zǒu"
+        },
+        "ja": {
+          "term": "いく",
+          "romanization": "iku"
+        },
+        "ko": {
+          "term": "가다",
+          "romanization": "gada"
+        },
+        "hi": {
+          "term": "जाना",
+          "romanization": "jaana"
+        },
+        "tl": {
+          "term": "punta"
+        },
+        "vi": {
+          "term": "đi"
+        },
+        "ar": {
+          "term": "ذهب",
+          "romanization": "dhahaba"
+        },
+        "sw": {
+          "term": "kwenda"
+        },
+        "nl": {
+          "term": "gaan"
+        }
+      }
+    },
+    {
+      "concept_id": "C056",
+      "category": "Action Words",
+      "concept_gloss": "come",
+      "languages": {
+        "en": {
+          "term": "come"
+        },
+        "es": {
+          "term": "venir"
+        },
+        "fr": {
+          "term": "venir"
+        },
+        "de": {
+          "term": "kommen"
+        },
+        "pt": {
+          "term": "vir"
+        },
+        "it": {
+          "term": "venire"
+        },
+        "zh": {
+          "term": "来",
+          "romanization": "lái"
+        },
+        "ja": {
+          "term": "くる",
+          "romanization": "kuru"
+        },
+        "ko": {
+          "term": "오다",
+          "romanization": "oda"
+        },
+        "hi": {
+          "term": "आना",
+          "romanization": "aana"
+        },
+        "tl": {
+          "term": "halika"
+        },
+        "vi": {
+          "term": "đến"
+        },
+        "ar": {
+          "term": "تعال",
+          "romanization": "ta'al"
+        },
+        "sw": {
+          "term": "kuja"
+        },
+        "nl": {
+          "term": "komen"
+        }
+      }
+    },
+    {
+      "concept_id": "C057",
+      "category": "Action Words",
+      "concept_gloss": "open",
+      "languages": {
+        "en": {
+          "term": "open"
+        },
+        "es": {
+          "term": "abrir"
+        },
+        "fr": {
+          "term": "ouvrir"
+        },
+        "de": {
+          "term": "aufmachen"
+        },
+        "pt": {
+          "term": "abrir"
+        },
+        "it": {
+          "term": "aprire"
+        },
+        "zh": {
+          "term": "打开",
+          "romanization": "dǎkāi"
+        },
+        "ja": {
+          "term": "あける",
+          "romanization": "akeru"
+        },
+        "ko": {
+          "term": "열다",
+          "romanization": "yeolda"
+        },
+        "hi": {
+          "term": "खोलना",
+          "romanization": "kholna"
+        },
+        "tl": {
+          "term": "buksan"
+        },
+        "vi": {
+          "term": "mở"
+        },
+        "ar": {
+          "term": "افتح",
+          "romanization": "iftah"
+        },
+        "sw": {
+          "term": "fungua"
+        },
+        "nl": {
+          "term": "openmaken"
+        }
+      }
+    },
+    {
+      "concept_id": "C058",
+      "category": "Action Words",
+      "concept_gloss": "look / see",
+      "languages": {
+        "en": {
+          "term": "look"
+        },
+        "es": {
+          "term": "mirar"
+        },
+        "fr": {
+          "term": "regarder"
+        },
+        "de": {
+          "term": "gucken"
+        },
+        "pt": {
+          "term": "olhar"
+        },
+        "it": {
+          "term": "guardare"
+        },
+        "zh": {
+          "term": "看",
+          "romanization": "kàn"
+        },
+        "ja": {
+          "term": "みる",
+          "romanization": "miru"
+        },
+        "ko": {
+          "term": "보다",
+          "romanization": "boda"
+        },
+        "hi": {
+          "term": "देखना",
+          "romanization": "dekhna"
+        },
+        "tl": {
+          "term": "tingin"
+        },
+        "vi": {
+          "term": "nhìn"
+        },
+        "ar": {
+          "term": "انظر",
+          "romanization": "unzur"
+        },
+        "sw": {
+          "term": "tazama"
+        },
+        "nl": {
+          "term": "kijken"
+        }
+      }
+    },
+    {
+      "concept_id": "C059",
+      "category": "Action Words",
+      "concept_gloss": "hug",
+      "languages": {
+        "en": {
+          "term": "hug"
+        },
+        "es": {
+          "term": "abrazo"
+        },
+        "fr": {
+          "term": "câlin"
+        },
+        "de": {
+          "term": "kuscheln"
+        },
+        "pt": {
+          "term": "abraço"
+        },
+        "it": {
+          "term": "abbraccio"
+        },
+        "zh": {
+          "term": "抱抱",
+          "romanization": "bàobao"
+        },
+        "ja": {
+          "term": "ぎゅっ",
+          "romanization": "gyu"
+        },
+        "ko": {
+          "term": "안아줘",
+          "romanization": "anajwo"
+        },
+        "hi": {
+          "term": "गले लगाना",
+          "romanization": "gale lagaana"
+        },
+        "tl": {
+          "term": "yakap"
+        },
+        "vi": {
+          "term": "ôm"
+        },
+        "ar": {
+          "term": "حضن",
+          "romanization": "hidn"
+        },
+        "sw": {
+          "term": "kumbatia"
+        },
+        "nl": {
+          "term": "knuffel"
+        }
+      }
+    },
+    {
+      "concept_id": "C060",
+      "category": "Action Words",
+      "concept_gloss": "jump",
+      "languages": {
+        "en": {
+          "term": "jump"
+        },
+        "es": {
+          "term": "saltar"
+        },
+        "fr": {
+          "term": "sauter"
+        },
+        "de": {
+          "term": "hüpfen"
+        },
+        "pt": {
+          "term": "pular"
+        },
+        "it": {
+          "term": "saltare"
+        },
+        "zh": {
+          "term": "跳",
+          "romanization": "tiào"
+        },
+        "ja": {
+          "term": "とぶ",
+          "romanization": "tobu"
+        },
+        "ko": {
+          "term": "뛰다",
+          "romanization": "ttwida"
+        },
+        "hi": {
+          "term": "कूदना",
+          "romanization": "koodna"
+        },
+        "tl": {
+          "term": "talon"
+        },
+        "vi": {
+          "term": "nhảy"
+        },
+        "ar": {
+          "term": "قفز",
+          "romanization": "qafaza"
+        },
+        "sw": {
+          "term": "ruka"
+        },
+        "nl": {
+          "term": "springen"
+        }
+      }
+    },
+    {
+      "concept_id": "C061",
+      "category": "Social/Polite",
+      "concept_gloss": "hello / hi",
+      "languages": {
+        "en": {
+          "term": "hi"
+        },
+        "es": {
+          "term": "hola"
+        },
+        "fr": {
+          "term": "coucou"
+        },
+        "de": {
+          "term": "hallo"
+        },
+        "pt": {
+          "term": "oi"
+        },
+        "it": {
+          "term": "ciao"
+        },
+        "zh": {
+          "term": "你好",
+          "romanization": "nǐhǎo"
+        },
+        "ja": {
+          "term": "こんにちは",
+          "romanization": "konnichiwa"
+        },
+        "ko": {
+          "term": "안녕",
+          "romanization": "annyeong"
+        },
+        "hi": {
+          "term": "नमस्ते",
+          "romanization": "namaste"
+        },
+        "tl": {
+          "term": "kumusta"
+        },
+        "vi": {
+          "term": "xin chào"
+        },
+        "ar": {
+          "term": "مرحبا",
+          "romanization": "marhaban"
+        },
+        "sw": {
+          "term": "habari"
+        },
+        "nl": {
+          "term": "hallo"
+        }
+      }
+    },
+    {
+      "concept_id": "C062",
+      "category": "Social/Polite",
+      "concept_gloss": "bye-bye / goodbye",
+      "languages": {
+        "en": {
+          "term": "bye-bye"
+        },
+        "es": {
+          "term": "adiós"
+        },
+        "fr": {
+          "term": "au revoir"
+        },
+        "de": {
+          "term": "tschüss"
+        },
+        "pt": {
+          "term": "tchau"
+        },
+        "it": {
+          "term": "ciao ciao"
+        },
+        "zh": {
+          "term": "拜拜",
+          "romanization": "bàibai"
+        },
+        "ja": {
+          "term": "バイバイ",
+          "romanization": "baibai"
+        },
+        "ko": {
+          "term": "잘 가",
+          "romanization": "jal ga"
+        },
+        "hi": {
+          "term": "बाय-बाय",
+          "romanization": "baay-baay"
+        },
+        "tl": {
+          "term": "paalam"
+        },
+        "vi": {
+          "term": "tạm biệt"
+        },
+        "ar": {
+          "term": "مع السلامة",
+          "romanization": "ma'a as-salama"
+        },
+        "sw": {
+          "term": "kwaheri"
+        },
+        "nl": {
+          "term": "dag"
+        }
+      }
+    },
+    {
+      "concept_id": "C063",
+      "category": "Social/Polite",
+      "concept_gloss": "please",
+      "languages": {
+        "en": {
+          "term": "please"
+        },
+        "es": {
+          "term": "por favor"
+        },
+        "fr": {
+          "term": "s'il te plaît"
+        },
+        "de": {
+          "term": "bitte"
+        },
+        "pt": {
+          "term": "por favor"
+        },
+        "it": {
+          "term": "per favore"
+        },
+        "zh": {
+          "term": "请",
+          "romanization": "qǐng"
+        },
+        "ja": {
+          "term": "ちょうだい",
+          "romanization": "chōdai"
+        },
+        "ko": {
+          "term": "주세요",
+          "romanization": "juseyo"
+        },
+        "hi": {
+          "term": "कृपया",
+          "romanization": "kripaya"
+        },
+        "tl": {
+          "term": "pakiusap"
+        },
+        "vi": {
+          "term": "làm ơn"
+        },
+        "ar": {
+          "term": "من فضلك",
+          "romanization": "min fadlik"
+        },
+        "sw": {
+          "term": "tafadhali"
+        },
+        "nl": {
+          "term": "alsjeblieft"
+        }
+      }
+    },
+    {
+      "concept_id": "C064",
+      "category": "Social/Polite",
+      "concept_gloss": "thank you",
+      "languages": {
+        "en": {
+          "term": "thank you"
+        },
+        "es": {
+          "term": "gracias"
+        },
+        "fr": {
+          "term": "merci"
+        },
+        "de": {
+          "term": "danke"
+        },
+        "pt": {
+          "term": "obrigado"
+        },
+        "it": {
+          "term": "grazie"
+        },
+        "zh": {
+          "term": "谢谢",
+          "romanization": "xièxie"
+        },
+        "ja": {
+          "term": "ありがとう",
+          "romanization": "arigatō"
+        },
+        "ko": {
+          "term": "고마워",
+          "romanization": "gomawo"
+        },
+        "hi": {
+          "term": "धन्यवाद",
+          "romanization": "dhanyavaad"
+        },
+        "tl": {
+          "term": "salamat"
+        },
+        "vi": {
+          "term": "cảm ơn"
+        },
+        "ar": {
+          "term": "شكرا",
+          "romanization": "shukran"
+        },
+        "sw": {
+          "term": "asante"
+        },
+        "nl": {
+          "term": "dank je"
+        }
+      }
+    },
+    {
+      "concept_id": "C065",
+      "category": "Social/Polite",
+      "concept_gloss": "yes",
+      "languages": {
+        "en": {
+          "term": "yes"
+        },
+        "es": {
+          "term": "sí"
+        },
+        "fr": {
+          "term": "oui"
+        },
+        "de": {
+          "term": "ja"
+        },
+        "pt": {
+          "term": "sim"
+        },
+        "it": {
+          "term": "sì"
+        },
+        "zh": {
+          "term": "是",
+          "romanization": "shì"
+        },
+        "ja": {
+          "term": "はい",
+          "romanization": "hai"
+        },
+        "ko": {
+          "term": "응",
+          "romanization": "eung"
+        },
+        "hi": {
+          "term": "हाँ",
+          "romanization": "haan"
+        },
+        "tl": {
+          "term": "oo"
+        },
+        "vi": {
+          "term": "có"
+        },
+        "ar": {
+          "term": "نعم",
+          "romanization": "na'am"
+        },
+        "sw": {
+          "term": "ndiyo"
+        },
+        "nl": {
+          "term": "ja"
+        }
+      }
+    },
+    {
+      "concept_id": "C066",
+      "category": "Social/Polite",
+      "concept_gloss": "no",
+      "languages": {
+        "en": {
+          "term": "no"
+        },
+        "es": {
+          "term": "no"
+        },
+        "fr": {
+          "term": "non"
+        },
+        "de": {
+          "term": "nein"
+        },
+        "pt": {
+          "term": "não"
+        },
+        "it": {
+          "term": "no"
+        },
+        "zh": {
+          "term": "不要",
+          "romanization": "bùyào"
+        },
+        "ja": {
+          "term": "いや",
+          "romanization": "iya"
+        },
+        "ko": {
+          "term": "아니",
+          "romanization": "ani"
+        },
+        "hi": {
+          "term": "नहीं",
+          "romanization": "nahin"
+        },
+        "tl": {
+          "term": "hindi"
+        },
+        "vi": {
+          "term": "không"
+        },
+        "ar": {
+          "term": "لا",
+          "romanization": "la"
+        },
+        "sw": {
+          "term": "hapana"
+        },
+        "nl": {
+          "term": "nee"
+        }
+      }
+    },
+    {
+      "concept_id": "C067",
+      "category": "Social/Polite",
+      "concept_gloss": "more",
+      "languages": {
+        "en": {
+          "term": "more"
+        },
+        "es": {
+          "term": "más"
+        },
+        "fr": {
+          "term": "encore"
+        },
+        "de": {
+          "term": "mehr"
+        },
+        "pt": {
+          "term": "mais"
+        },
+        "it": {
+          "term": "ancora"
+        },
+        "zh": {
+          "term": "还要",
+          "romanization": "háiyào"
+        },
+        "ja": {
+          "term": "もっと",
+          "romanization": "motto"
+        },
+        "ko": {
+          "term": "더",
+          "romanization": "deo"
+        },
+        "hi": {
+          "term": "और",
+          "romanization": "aur"
+        },
+        "tl": {
+          "term": "pa"
+        },
+        "vi": {
+          "term": "nữa"
+        },
+        "ar": {
+          "term": "المزيد",
+          "romanization": "al-mazid"
+        },
+        "sw": {
+          "term": "zaidi"
+        },
+        "nl": {
+          "term": "meer"
+        }
+      }
+    },
+    {
+      "concept_id": "C068",
+      "category": "Social/Polite",
+      "concept_gloss": "all done / finished",
+      "languages": {
+        "en": {
+          "term": "all done"
+        },
+        "es": {
+          "term": "listo"
+        },
+        "fr": {
+          "term": "fini"
+        },
+        "de": {
+          "term": "fertig"
+        },
+        "pt": {
+          "term": "acabou"
+        },
+        "it": {
+          "term": "finito"
+        },
+        "zh": {
+          "term": "好了",
+          "romanization": "hǎole"
+        },
+        "ja": {
+          "term": "おしまい",
+          "romanization": "oshimai"
+        },
+        "ko": {
+          "term": "다 했어",
+          "romanization": "da haesseo"
+        },
+        "hi": {
+          "term": "खत्म",
+          "romanization": "khatm"
+        },
+        "tl": {
+          "term": "tapos na"
+        },
+        "vi": {
+          "term": "xong rồi"
+        },
+        "ar": {
+          "term": "خلص",
+          "romanization": "khalas"
+        },
+        "sw": {
+          "term": "imeisha"
+        },
+        "nl": {
+          "term": "klaar"
+        }
+      }
+    },
+    {
+      "concept_id": "C069",
+      "category": "Social/Polite",
+      "concept_gloss": "sorry",
+      "languages": {
+        "en": {
+          "term": "sorry"
+        },
+        "es": {
+          "term": "perdón"
+        },
+        "fr": {
+          "term": "pardon"
+        },
+        "de": {
+          "term": "Entschuldigung"
+        },
+        "pt": {
+          "term": "desculpa"
+        },
+        "it": {
+          "term": "scusa"
+        },
+        "zh": {
+          "term": "对不起",
+          "romanization": "duìbuqǐ"
+        },
+        "ja": {
+          "term": "ごめんね",
+          "romanization": "gomen ne"
+        },
+        "ko": {
+          "term": "미안해",
+          "romanization": "mianhae"
+        },
+        "hi": {
+          "term": "माफ़ करना",
+          "romanization": "maaf karna"
+        },
+        "tl": {
+          "term": "pasensya"
+        },
+        "vi": {
+          "term": "xin lỗi"
+        },
+        "ar": {
+          "term": "آسف",
+          "romanization": "asif"
+        },
+        "sw": {
+          "term": "samahani"
+        },
+        "nl": {
+          "term": "sorry"
+        }
+      }
+    },
+    {
+      "concept_id": "C070",
+      "category": "Social/Polite",
+      "concept_gloss": "goodnight",
+      "languages": {
+        "en": {
+          "term": "night-night"
+        },
+        "es": {
+          "term": "buenas noches"
+        },
+        "fr": {
+          "term": "bonne nuit"
+        },
+        "de": {
+          "term": "gute Nacht"
+        },
+        "pt": {
+          "term": "boa noite"
+        },
+        "it": {
+          "term": "buonanotte"
+        },
+        "zh": {
+          "term": "晚安",
+          "romanization": "wǎn'ān"
+        },
+        "ja": {
+          "term": "おやすみ",
+          "romanization": "oyasumi"
+        },
+        "ko": {
+          "term": "잘 자",
+          "romanization": "jal ja"
+        },
+        "hi": {
+          "term": "शुभ रात्रि",
+          "romanization": "shubh ratri"
+        },
+        "tl": {
+          "term": "magandang gabi"
+        },
+        "vi": {
+          "term": "chúc ngủ ngon"
+        },
+        "ar": {
+          "term": "تصبح على خير",
+          "romanization": "tusbih ala khayr"
+        },
+        "sw": {
+          "term": "lala salama"
+        },
+        "nl": {
+          "term": "welterusten"
+        }
+      }
+    },
+    {
+      "concept_id": "C071",
+      "category": "Body",
+      "concept_gloss": "hand",
+      "languages": {
+        "en": {
+          "term": "hand"
+        },
+        "es": {
+          "term": "mano"
+        },
+        "fr": {
+          "term": "main"
+        },
+        "de": {
+          "term": "Hand"
+        },
+        "pt": {
+          "term": "mão"
+        },
+        "it": {
+          "term": "mano"
+        },
+        "zh": {
+          "term": "手",
+          "romanization": "shǒu"
+        },
+        "ja": {
+          "term": "て",
+          "romanization": "te"
+        },
+        "ko": {
+          "term": "손",
+          "romanization": "son"
+        },
+        "hi": {
+          "term": "हाथ",
+          "romanization": "haath"
+        },
+        "tl": {
+          "term": "kamay"
+        },
+        "vi": {
+          "term": "tay"
+        },
+        "ar": {
+          "term": "يد",
+          "romanization": "yad"
+        },
+        "sw": {
+          "term": "mkono"
+        },
+        "nl": {
+          "term": "hand"
+        }
+      }
+    },
+    {
+      "concept_id": "C072",
+      "category": "Body",
+      "concept_gloss": "foot",
+      "languages": {
+        "en": {
+          "term": "foot"
+        },
+        "es": {
+          "term": "pie"
+        },
+        "fr": {
+          "term": "pied"
+        },
+        "de": {
+          "term": "Fuß"
+        },
+        "pt": {
+          "term": "pé"
+        },
+        "it": {
+          "term": "piede"
+        },
+        "zh": {
+          "term": "脚",
+          "romanization": "jiǎo"
+        },
+        "ja": {
+          "term": "あし",
+          "romanization": "ashi"
+        },
+        "ko": {
+          "term": "발",
+          "romanization": "bal"
+        },
+        "hi": {
+          "term": "पैर",
+          "romanization": "pair"
+        },
+        "tl": {
+          "term": "paa"
+        },
+        "vi": {
+          "term": "chân"
+        },
+        "ar": {
+          "term": "قدم",
+          "romanization": "qadam"
+        },
+        "sw": {
+          "term": "mguu"
+        },
+        "nl": {
+          "term": "voet"
+        }
+      }
+    },
+    {
+      "concept_id": "C073",
+      "category": "Body",
+      "concept_gloss": "eye",
+      "languages": {
+        "en": {
+          "term": "eye"
+        },
+        "es": {
+          "term": "ojo"
+        },
+        "fr": {
+          "term": "œil"
+        },
+        "de": {
+          "term": "Auge"
+        },
+        "pt": {
+          "term": "olho"
+        },
+        "it": {
+          "term": "occhio"
+        },
+        "zh": {
+          "term": "眼睛",
+          "romanization": "yǎnjing"
+        },
+        "ja": {
+          "term": "め",
+          "romanization": "me"
+        },
+        "ko": {
+          "term": "눈",
+          "romanization": "nun"
+        },
+        "hi": {
+          "term": "आँख",
+          "romanization": "aankh"
+        },
+        "tl": {
+          "term": "mata"
+        },
+        "vi": {
+          "term": "mắt"
+        },
+        "ar": {
+          "term": "عين",
+          "romanization": "ayn"
+        },
+        "sw": {
+          "term": "jicho"
+        },
+        "nl": {
+          "term": "oog"
+        }
+      }
+    },
+    {
+      "concept_id": "C074",
+      "category": "Body",
+      "concept_gloss": "nose",
+      "languages": {
+        "en": {
+          "term": "nose"
+        },
+        "es": {
+          "term": "nariz"
+        },
+        "fr": {
+          "term": "nez"
+        },
+        "de": {
+          "term": "Nase"
+        },
+        "pt": {
+          "term": "nariz"
+        },
+        "it": {
+          "term": "naso"
+        },
+        "zh": {
+          "term": "鼻子",
+          "romanization": "bízi"
+        },
+        "ja": {
+          "term": "はな",
+          "romanization": "hana"
+        },
+        "ko": {
+          "term": "코",
+          "romanization": "ko"
+        },
+        "hi": {
+          "term": "नाक",
+          "romanization": "naak"
+        },
+        "tl": {
+          "term": "ilong"
+        },
+        "vi": {
+          "term": "mũi"
+        },
+        "ar": {
+          "term": "أنف",
+          "romanization": "anf"
+        },
+        "sw": {
+          "term": "pua"
+        },
+        "nl": {
+          "term": "neus"
+        }
+      }
+    },
+    {
+      "concept_id": "C075",
+      "category": "Body",
+      "concept_gloss": "mouth",
+      "languages": {
+        "en": {
+          "term": "mouth"
+        },
+        "es": {
+          "term": "boca"
+        },
+        "fr": {
+          "term": "bouche"
+        },
+        "de": {
+          "term": "Mund"
+        },
+        "pt": {
+          "term": "boca"
+        },
+        "it": {
+          "term": "bocca"
+        },
+        "zh": {
+          "term": "嘴巴",
+          "romanization": "zuǐba"
+        },
+        "ja": {
+          "term": "くち",
+          "romanization": "kuchi"
+        },
+        "ko": {
+          "term": "입",
+          "romanization": "ip"
+        },
+        "hi": {
+          "term": "मुँह",
+          "romanization": "munh"
+        },
+        "tl": {
+          "term": "bibig"
+        },
+        "vi": {
+          "term": "miệng"
+        },
+        "ar": {
+          "term": "فم",
+          "romanization": "fam"
+        },
+        "sw": {
+          "term": "mdomo"
+        },
+        "nl": {
+          "term": "mond"
+        }
+      }
+    },
+    {
+      "concept_id": "C076",
+      "category": "Body",
+      "concept_gloss": "ear",
+      "languages": {
+        "en": {
+          "term": "ear"
+        },
+        "es": {
+          "term": "oreja"
+        },
+        "fr": {
+          "term": "oreille"
+        },
+        "de": {
+          "term": "Ohr"
+        },
+        "pt": {
+          "term": "orelha"
+        },
+        "it": {
+          "term": "orecchio"
+        },
+        "zh": {
+          "term": "耳朵",
+          "romanization": "ěrduo"
+        },
+        "ja": {
+          "term": "みみ",
+          "romanization": "mimi"
+        },
+        "ko": {
+          "term": "귀",
+          "romanization": "gwi"
+        },
+        "hi": {
+          "term": "कान",
+          "romanization": "kaan"
+        },
+        "tl": {
+          "term": "tainga"
+        },
+        "vi": {
+          "term": "tai"
+        },
+        "ar": {
+          "term": "أذن",
+          "romanization": "udhun"
+        },
+        "sw": {
+          "term": "sikio"
+        },
+        "nl": {
+          "term": "oor"
+        }
+      }
+    },
+    {
+      "concept_id": "C077",
+      "category": "Body",
+      "concept_gloss": "belly / tummy",
+      "languages": {
+        "en": {
+          "term": "tummy"
+        },
+        "es": {
+          "term": "barriga"
+        },
+        "fr": {
+          "term": "ventre"
+        },
+        "de": {
+          "term": "Bauch"
+        },
+        "pt": {
+          "term": "barriga"
+        },
+        "it": {
+          "term": "pancino"
+        },
+        "zh": {
+          "term": "肚子",
+          "romanization": "dùzi"
+        },
+        "ja": {
+          "term": "おなか",
+          "romanization": "onaka"
+        },
+        "ko": {
+          "term": "배",
+          "romanization": "bae"
+        },
+        "hi": {
+          "term": "पेट",
+          "romanization": "pet"
+        },
+        "tl": {
+          "term": "tiyan"
+        },
+        "vi": {
+          "term": "bụng"
+        },
+        "ar": {
+          "term": "بطن",
+          "romanization": "batn"
+        },
+        "sw": {
+          "term": "tumbo"
+        },
+        "nl": {
+          "term": "buik"
+        }
+      }
+    },
+    {
+      "concept_id": "C078",
+      "category": "Body",
+      "concept_gloss": "head",
+      "languages": {
+        "en": {
+          "term": "head"
+        },
+        "es": {
+          "term": "cabeza"
+        },
+        "fr": {
+          "term": "tête"
+        },
+        "de": {
+          "term": "Kopf"
+        },
+        "pt": {
+          "term": "cabeça"
+        },
+        "it": {
+          "term": "testa"
+        },
+        "zh": {
+          "term": "头",
+          "romanization": "tóu"
+        },
+        "ja": {
+          "term": "あたま",
+          "romanization": "atama"
+        },
+        "ko": {
+          "term": "머리",
+          "romanization": "meori"
+        },
+        "hi": {
+          "term": "सिर",
+          "romanization": "sir"
+        },
+        "tl": {
+          "term": "ulo"
+        },
+        "vi": {
+          "term": "đầu"
+        },
+        "ar": {
+          "term": "رأس",
+          "romanization": "ra's"
+        },
+        "sw": {
+          "term": "kichwa"
+        },
+        "nl": {
+          "term": "hoofd"
+        }
+      }
+    },
+    {
+      "concept_id": "C079",
+      "category": "Body",
+      "concept_gloss": "hair",
+      "languages": {
+        "en": {
+          "term": "hair"
+        },
+        "es": {
+          "term": "pelo"
+        },
+        "fr": {
+          "term": "cheveux"
+        },
+        "de": {
+          "term": "Haare"
+        },
+        "pt": {
+          "term": "cabelo"
+        },
+        "it": {
+          "term": "capelli"
+        },
+        "zh": {
+          "term": "头发",
+          "romanization": "tóufa"
+        },
+        "ja": {
+          "term": "かみ",
+          "romanization": "kami"
+        },
+        "ko": {
+          "term": "머리카락",
+          "romanization": "meorikarak"
+        },
+        "hi": {
+          "term": "बाल",
+          "romanization": "baal"
+        },
+        "tl": {
+          "term": "buhok"
+        },
+        "vi": {
+          "term": "tóc"
+        },
+        "ar": {
+          "term": "شعر",
+          "romanization": "sha'r"
+        },
+        "sw": {
+          "term": "nywele"
+        },
+        "nl": {
+          "term": "haar"
+        }
+      }
+    },
+    {
+      "concept_id": "C080",
+      "category": "Body",
+      "concept_gloss": "tooth",
+      "languages": {
+        "en": {
+          "term": "tooth"
+        },
+        "es": {
+          "term": "diente"
+        },
+        "fr": {
+          "term": "dent"
+        },
+        "de": {
+          "term": "Zahn"
+        },
+        "pt": {
+          "term": "dente"
+        },
+        "it": {
+          "term": "dente"
+        },
+        "zh": {
+          "term": "牙齿",
+          "romanization": "yáchǐ"
+        },
+        "ja": {
+          "term": "は",
+          "romanization": "ha"
+        },
+        "ko": {
+          "term": "이",
+          "romanization": "i"
+        },
+        "hi": {
+          "term": "दाँत",
+          "romanization": "daant"
+        },
+        "tl": {
+          "term": "ngipin"
+        },
+        "vi": {
+          "term": "răng"
+        },
+        "ar": {
+          "term": "سن",
+          "romanization": "sinn"
+        },
+        "sw": {
+          "term": "jino"
+        },
+        "nl": {
+          "term": "tand"
+        }
+      }
+    },
+    {
+      "concept_id": "C081",
+      "category": "Objects",
+      "concept_gloss": "ball",
+      "languages": {
+        "en": {
+          "term": "ball"
+        },
+        "es": {
+          "term": "pelota"
+        },
+        "fr": {
+          "term": "balle"
+        },
+        "de": {
+          "term": "Ball"
+        },
+        "pt": {
+          "term": "bola"
+        },
+        "it": {
+          "term": "palla"
+        },
+        "zh": {
+          "term": "球",
+          "romanization": "qiú"
+        },
+        "ja": {
+          "term": "ボール",
+          "romanization": "bōru"
+        },
+        "ko": {
+          "term": "공",
+          "romanization": "gong"
+        },
+        "hi": {
+          "term": "गेंद",
+          "romanization": "gend"
+        },
+        "tl": {
+          "term": "bola"
+        },
+        "vi": {
+          "term": "bóng"
+        },
+        "ar": {
+          "term": "كرة",
+          "romanization": "kura"
+        },
+        "sw": {
+          "term": "mpira"
+        },
+        "nl": {
+          "term": "bal"
+        }
+      }
+    },
+    {
+      "concept_id": "C082",
+      "category": "Objects",
+      "concept_gloss": "book",
+      "languages": {
+        "en": {
+          "term": "book"
+        },
+        "es": {
+          "term": "libro"
+        },
+        "fr": {
+          "term": "livre"
+        },
+        "de": {
+          "term": "Buch"
+        },
+        "pt": {
+          "term": "livro"
+        },
+        "it": {
+          "term": "libro"
+        },
+        "zh": {
+          "term": "书",
+          "romanization": "shū"
+        },
+        "ja": {
+          "term": "ほん",
+          "romanization": "hon"
+        },
+        "ko": {
+          "term": "책",
+          "romanization": "chaek"
+        },
+        "hi": {
+          "term": "किताब",
+          "romanization": "kitaab"
+        },
+        "tl": {
+          "term": "libro"
+        },
+        "vi": {
+          "term": "sách"
+        },
+        "ar": {
+          "term": "كتاب",
+          "romanization": "kitab"
+        },
+        "sw": {
+          "term": "kitabu"
+        },
+        "nl": {
+          "term": "boek"
+        }
+      }
+    },
+    {
+      "concept_id": "C083",
+      "category": "Objects",
+      "concept_gloss": "car",
+      "languages": {
+        "en": {
+          "term": "car"
+        },
+        "es": {
+          "term": "coche"
+        },
+        "fr": {
+          "term": "voiture"
+        },
+        "de": {
+          "term": "Auto"
+        },
+        "pt": {
+          "term": "carro"
+        },
+        "it": {
+          "term": "macchina"
+        },
+        "zh": {
+          "term": "汽车",
+          "romanization": "qìchē"
+        },
+        "ja": {
+          "term": "くるま",
+          "romanization": "kuruma"
+        },
+        "ko": {
+          "term": "자동차",
+          "romanization": "jadongcha"
+        },
+        "hi": {
+          "term": "गाड़ी",
+          "romanization": "gaadi"
+        },
+        "tl": {
+          "term": "kotse"
+        },
+        "vi": {
+          "term": "xe hơi"
+        },
+        "ar": {
+          "term": "سيارة",
+          "romanization": "sayyara"
+        },
+        "sw": {
+          "term": "gari"
+        },
+        "nl": {
+          "term": "auto"
+        }
+      }
+    },
+    {
+      "concept_id": "C084",
+      "category": "Objects",
+      "concept_gloss": "bus",
+      "languages": {
+        "en": {
+          "term": "bus"
+        },
+        "es": {
+          "term": "autobús"
+        },
+        "fr": {
+          "term": "bus"
+        },
+        "de": {
+          "term": "Bus"
+        },
+        "pt": {
+          "term": "ônibus"
+        },
+        "it": {
+          "term": "autobus"
+        },
+        "zh": {
+          "term": "公交车",
+          "romanization": "gōngjiāochē"
+        },
+        "ja": {
+          "term": "バス",
+          "romanization": "basu"
+        },
+        "ko": {
+          "term": "버스",
+          "romanization": "beoseu"
+        },
+        "hi": {
+          "term": "बस",
+          "romanization": "bas"
+        },
+        "tl": {
+          "term": "bus"
+        },
+        "vi": {
+          "term": "xe buýt"
+        },
+        "ar": {
+          "term": "حافلة",
+          "romanization": "hafila"
+        },
+        "sw": {
+          "term": "basi"
+        },
+        "nl": {
+          "term": "bus"
+        }
+      }
+    },
+    {
+      "concept_id": "C085",
+      "category": "Objects",
+      "concept_gloss": "house / home",
+      "languages": {
+        "en": {
+          "term": "house"
+        },
+        "es": {
+          "term": "casa"
+        },
+        "fr": {
+          "term": "maison"
+        },
+        "de": {
+          "term": "Haus"
+        },
+        "pt": {
+          "term": "casa"
+        },
+        "it": {
+          "term": "casa"
+        },
+        "zh": {
+          "term": "家",
+          "romanization": "jiā"
+        },
+        "ja": {
+          "term": "おうち",
+          "romanization": "ouchi"
+        },
+        "ko": {
+          "term": "집",
+          "romanization": "jip"
+        },
+        "hi": {
+          "term": "घर",
+          "romanization": "ghar"
+        },
+        "tl": {
+          "term": "bahay"
+        },
+        "vi": {
+          "term": "nhà"
+        },
+        "ar": {
+          "term": "بيت",
+          "romanization": "bayt"
+        },
+        "sw": {
+          "term": "nyumba"
+        },
+        "nl": {
+          "term": "huis"
+        }
+      }
+    },
+    {
+      "concept_id": "C086",
+      "category": "Objects",
+      "concept_gloss": "door",
+      "languages": {
+        "en": {
+          "term": "door"
+        },
+        "es": {
+          "term": "puerta"
+        },
+        "fr": {
+          "term": "porte"
+        },
+        "de": {
+          "term": "Tür"
+        },
+        "pt": {
+          "term": "porta"
+        },
+        "it": {
+          "term": "porta"
+        },
+        "zh": {
+          "term": "门",
+          "romanization": "mén"
+        },
+        "ja": {
+          "term": "ドア",
+          "romanization": "doa"
+        },
+        "ko": {
+          "term": "문",
+          "romanization": "mun"
+        },
+        "hi": {
+          "term": "दरवाज़ा",
+          "romanization": "darwaza"
+        },
+        "tl": {
+          "term": "pinto"
+        },
+        "vi": {
+          "term": "cửa"
+        },
+        "ar": {
+          "term": "باب",
+          "romanization": "bab"
+        },
+        "sw": {
+          "term": "mlango"
+        },
+        "nl": {
+          "term": "deur"
+        }
+      }
+    },
+    {
+      "concept_id": "C087",
+      "category": "Objects",
+      "concept_gloss": "chair",
+      "languages": {
+        "en": {
+          "term": "chair"
+        },
+        "es": {
+          "term": "silla"
+        },
+        "fr": {
+          "term": "chaise"
+        },
+        "de": {
+          "term": "Stuhl"
+        },
+        "pt": {
+          "term": "cadeira"
+        },
+        "it": {
+          "term": "sedia"
+        },
+        "zh": {
+          "term": "椅子",
+          "romanization": "yǐzi"
+        },
+        "ja": {
+          "term": "いす",
+          "romanization": "isu"
+        },
+        "ko": {
+          "term": "의자",
+          "romanization": "uija"
+        },
+        "hi": {
+          "term": "कुर्सी",
+          "romanization": "kursi"
+        },
+        "tl": {
+          "term": "upuan"
+        },
+        "vi": {
+          "term": "ghế"
+        },
+        "ar": {
+          "term": "كرسي",
+          "romanization": "kursi"
+        },
+        "sw": {
+          "term": "kiti"
+        },
+        "nl": {
+          "term": "stoel"
+        }
+      }
+    },
+    {
+      "concept_id": "C088",
+      "category": "Objects",
+      "concept_gloss": "key",
+      "languages": {
+        "en": {
+          "term": "key"
+        },
+        "es": {
+          "term": "llave"
+        },
+        "fr": {
+          "term": "clé"
+        },
+        "de": {
+          "term": "Schlüssel"
+        },
+        "pt": {
+          "term": "chave"
+        },
+        "it": {
+          "term": "chiave"
+        },
+        "zh": {
+          "term": "钥匙",
+          "romanization": "yàoshi"
+        },
+        "ja": {
+          "term": "かぎ",
+          "romanization": "kagi"
+        },
+        "ko": {
+          "term": "열쇠",
+          "romanization": "yeolsoe"
+        },
+        "hi": {
+          "term": "चाबी",
+          "romanization": "chaabi"
+        },
+        "tl": {
+          "term": "susi"
+        },
+        "vi": {
+          "term": "chìa khóa"
+        },
+        "ar": {
+          "term": "مفتاح",
+          "romanization": "miftah"
+        },
+        "sw": {
+          "term": "ufunguo"
+        },
+        "nl": {
+          "term": "sleutel"
+        }
+      }
+    },
+    {
+      "concept_id": "C089",
+      "category": "Objects",
+      "concept_gloss": "phone",
+      "languages": {
+        "en": {
+          "term": "phone"
+        },
+        "es": {
+          "term": "teléfono"
+        },
+        "fr": {
+          "term": "téléphone"
+        },
+        "de": {
+          "term": "Telefon"
+        },
+        "pt": {
+          "term": "telefone"
+        },
+        "it": {
+          "term": "telefono"
+        },
+        "zh": {
+          "term": "电话",
+          "romanization": "diànhuà"
+        },
+        "ja": {
+          "term": "でんわ",
+          "romanization": "denwa"
+        },
+        "ko": {
+          "term": "전화",
+          "romanization": "jeonhwa"
+        },
+        "hi": {
+          "term": "फ़ोन",
+          "romanization": "fon"
+        },
+        "tl": {
+          "term": "telepono"
+        },
+        "vi": {
+          "term": "điện thoại"
+        },
+        "ar": {
+          "term": "هاتف",
+          "romanization": "hatif"
+        },
+        "sw": {
+          "term": "simu"
+        },
+        "nl": {
+          "term": "telefoon"
+        }
+      }
+    },
+    {
+      "concept_id": "C090",
+      "category": "Objects",
+      "concept_gloss": "light",
+      "languages": {
+        "en": {
+          "term": "light"
+        },
+        "es": {
+          "term": "luz"
+        },
+        "fr": {
+          "term": "lumière"
+        },
+        "de": {
+          "term": "Licht"
+        },
+        "pt": {
+          "term": "luz"
+        },
+        "it": {
+          "term": "luce"
+        },
+        "zh": {
+          "term": "灯",
+          "romanization": "dēng"
+        },
+        "ja": {
+          "term": "でんき",
+          "romanization": "denki"
+        },
+        "ko": {
+          "term": "불",
+          "romanization": "bul"
+        },
+        "hi": {
+          "term": "रोशनी",
+          "romanization": "roshni"
+        },
+        "tl": {
+          "term": "ilaw"
+        },
+        "vi": {
+          "term": "đèn"
+        },
+        "ar": {
+          "term": "ضوء",
+          "romanization": "daw'"
+        },
+        "sw": {
+          "term": "taa"
+        },
+        "nl": {
+          "term": "licht"
+        }
+      }
+    },
+    {
+      "concept_id": "C091",
+      "category": "Feelings",
+      "concept_gloss": "happy",
+      "languages": {
+        "en": {
+          "term": "happy"
+        },
+        "es": {
+          "term": "feliz"
+        },
+        "fr": {
+          "term": "content"
+        },
+        "de": {
+          "term": "froh"
+        },
+        "pt": {
+          "term": "feliz"
+        },
+        "it": {
+          "term": "felice"
+        },
+        "zh": {
+          "term": "开心",
+          "romanization": "kāixīn"
+        },
+        "ja": {
+          "term": "うれしい",
+          "romanization": "ureshī"
+        },
+        "ko": {
+          "term": "행복해",
+          "romanization": "haengbokhae"
+        },
+        "hi": {
+          "term": "खुश",
+          "romanization": "khush"
+        },
+        "tl": {
+          "term": "masaya"
+        },
+        "vi": {
+          "term": "vui"
+        },
+        "ar": {
+          "term": "سعيد",
+          "romanization": "sa'id"
+        },
+        "sw": {
+          "term": "furaha"
+        },
+        "nl": {
+          "term": "blij"
+        }
+      }
+    },
+    {
+      "concept_id": "C092",
+      "category": "Feelings",
+      "concept_gloss": "sad",
+      "languages": {
+        "en": {
+          "term": "sad"
+        },
+        "es": {
+          "term": "triste"
+        },
+        "fr": {
+          "term": "triste"
+        },
+        "de": {
+          "term": "traurig"
+        },
+        "pt": {
+          "term": "triste"
+        },
+        "it": {
+          "term": "triste"
+        },
+        "zh": {
+          "term": "难过",
+          "romanization": "nánguò"
+        },
+        "ja": {
+          "term": "かなしい",
+          "romanization": "kanashī"
+        },
+        "ko": {
+          "term": "슬퍼",
+          "romanization": "seulpeo"
+        },
+        "hi": {
+          "term": "उदास",
+          "romanization": "udaas"
+        },
+        "tl": {
+          "term": "malungkot"
+        },
+        "vi": {
+          "term": "buồn"
+        },
+        "ar": {
+          "term": "حزين",
+          "romanization": "hazin"
+        },
+        "sw": {
+          "term": "huzuni"
+        },
+        "nl": {
+          "term": "verdrietig"
+        }
+      }
+    },
+    {
+      "concept_id": "C093",
+      "category": "Feelings",
+      "concept_gloss": "angry / mad",
+      "languages": {
+        "en": {
+          "term": "mad"
+        },
+        "es": {
+          "term": "enojado"
+        },
+        "fr": {
+          "term": "fâché"
+        },
+        "de": {
+          "term": "wütend"
+        },
+        "pt": {
+          "term": "bravo"
+        },
+        "it": {
+          "term": "arrabbiato"
+        },
+        "zh": {
+          "term": "生气",
+          "romanization": "shēngqì"
+        },
+        "ja": {
+          "term": "おこった",
+          "romanization": "okotta"
+        },
+        "ko": {
+          "term": "화나",
+          "romanization": "hwana"
+        },
+        "hi": {
+          "term": "गुस्सा",
+          "romanization": "gussa"
+        },
+        "tl": {
+          "term": "galit"
+        },
+        "vi": {
+          "term": "giận"
+        },
+        "ar": {
+          "term": "غاضب",
+          "romanization": "ghadib"
+        },
+        "sw": {
+          "term": "hasira"
+        },
+        "nl": {
+          "term": "boos"
+        }
+      }
+    },
+    {
+      "concept_id": "C094",
+      "category": "Feelings",
+      "concept_gloss": "tired / sleepy",
+      "languages": {
+        "en": {
+          "term": "sleepy"
+        },
+        "es": {
+          "term": "cansado"
+        },
+        "fr": {
+          "term": "fatigué"
+        },
+        "de": {
+          "term": "müde"
+        },
+        "pt": {
+          "term": "cansado"
+        },
+        "it": {
+          "term": "stanco"
+        },
+        "zh": {
+          "term": "困",
+          "romanization": "kùn"
+        },
+        "ja": {
+          "term": "ねむい",
+          "romanization": "nemui"
+        },
+        "ko": {
+          "term": "졸려",
+          "romanization": "jollyeo"
+        },
+        "hi": {
+          "term": "थका",
+          "romanization": "thaka"
+        },
+        "tl": {
+          "term": "antok"
+        },
+        "vi": {
+          "term": "buồn ngủ"
+        },
+        "ar": {
+          "term": "نعسان",
+          "romanization": "na'san"
+        },
+        "sw": {
+          "term": "choka"
+        },
+        "nl": {
+          "term": "moe"
+        }
+      }
+    },
+    {
+      "concept_id": "C095",
+      "category": "Feelings",
+      "concept_gloss": "hungry",
+      "languages": {
+        "en": {
+          "term": "hungry"
+        },
+        "es": {
+          "term": "hambre"
+        },
+        "fr": {
+          "term": "faim"
+        },
+        "de": {
+          "term": "hungrig"
+        },
+        "pt": {
+          "term": "fome"
+        },
+        "it": {
+          "term": "fame"
+        },
+        "zh": {
+          "term": "饿",
+          "romanization": "è"
+        },
+        "ja": {
+          "term": "おなかすいた",
+          "romanization": "onaka suita"
+        },
+        "ko": {
+          "term": "배고파",
+          "romanization": "baegopa"
+        },
+        "hi": {
+          "term": "भूख",
+          "romanization": "bhookh"
+        },
+        "tl": {
+          "term": "gutom"
+        },
+        "vi": {
+          "term": "đói"
+        },
+        "ar": {
+          "term": "جائع",
+          "romanization": "ja'i'"
+        },
+        "sw": {
+          "term": "njaa"
+        },
+        "nl": {
+          "term": "honger"
+        }
+      }
+    },
+    {
+      "concept_id": "C096",
+      "category": "Feelings",
+      "concept_gloss": "thirsty",
+      "languages": {
+        "en": {
+          "term": "thirsty"
+        },
+        "es": {
+          "term": "sed"
+        },
+        "fr": {
+          "term": "soif"
+        },
+        "de": {
+          "term": "durstig"
+        },
+        "pt": {
+          "term": "sede"
+        },
+        "it": {
+          "term": "sete"
+        },
+        "zh": {
+          "term": "渴",
+          "romanization": "kě"
+        },
+        "ja": {
+          "term": "のどかわいた",
+          "romanization": "nodo kawaita"
+        },
+        "ko": {
+          "term": "목말라",
+          "romanization": "mongmalla"
+        },
+        "hi": {
+          "term": "प्यास",
+          "romanization": "pyaas"
+        },
+        "tl": {
+          "term": "uhaw"
+        },
+        "vi": {
+          "term": "khát"
+        },
+        "ar": {
+          "term": "عطشان",
+          "romanization": "atshan"
+        },
+        "sw": {
+          "term": "kiu"
+        },
+        "nl": {
+          "term": "dorst"
+        }
+      }
+    },
+    {
+      "concept_id": "C097",
+      "category": "Feelings",
+      "concept_gloss": "scared / afraid",
+      "languages": {
+        "en": {
+          "term": "scared"
+        },
+        "es": {
+          "term": "miedo"
+        },
+        "fr": {
+          "term": "peur"
+        },
+        "de": {
+          "term": "Angst"
+        },
+        "pt": {
+          "term": "medo"
+        },
+        "it": {
+          "term": "paura"
+        },
+        "zh": {
+          "term": "害怕",
+          "romanization": "hàipà"
+        },
+        "ja": {
+          "term": "こわい",
+          "romanization": "kowai"
+        },
+        "ko": {
+          "term": "무서워",
+          "romanization": "museowo"
+        },
+        "hi": {
+          "term": "डर",
+          "romanization": "dar"
+        },
+        "tl": {
+          "term": "takot"
+        },
+        "vi": {
+          "term": "sợ"
+        },
+        "ar": {
+          "term": "خائف",
+          "romanization": "kha'if"
+        },
+        "sw": {
+          "term": "woga"
+        },
+        "nl": {
+          "term": "bang"
+        }
+      }
+    },
+    {
+      "concept_id": "C098",
+      "category": "Feelings",
+      "concept_gloss": "hot",
+      "languages": {
+        "en": {
+          "term": "hot"
+        },
+        "es": {
+          "term": "caliente"
+        },
+        "fr": {
+          "term": "chaud"
+        },
+        "de": {
+          "term": "heiß"
+        },
+        "pt": {
+          "term": "quente"
+        },
+        "it": {
+          "term": "caldo"
+        },
+        "zh": {
+          "term": "热",
+          "romanization": "rè"
+        },
+        "ja": {
+          "term": "あつい",
+          "romanization": "atsui"
+        },
+        "ko": {
+          "term": "뜨거워",
+          "romanization": "tteugeowo"
+        },
+        "hi": {
+          "term": "गरम",
+          "romanization": "garam"
+        },
+        "tl": {
+          "term": "mainit"
+        },
+        "vi": {
+          "term": "nóng"
+        },
+        "ar": {
+          "term": "حار",
+          "romanization": "harr"
+        },
+        "sw": {
+          "term": "moto"
+        },
+        "nl": {
+          "term": "heet"
+        }
+      }
+    },
+    {
+      "concept_id": "C099",
+      "category": "Feelings",
+      "concept_gloss": "cold",
+      "languages": {
+        "en": {
+          "term": "cold"
+        },
+        "es": {
+          "term": "frío"
+        },
+        "fr": {
+          "term": "froid"
+        },
+        "de": {
+          "term": "kalt"
+        },
+        "pt": {
+          "term": "frio"
+        },
+        "it": {
+          "term": "freddo"
+        },
+        "zh": {
+          "term": "冷",
+          "romanization": "lěng"
+        },
+        "ja": {
+          "term": "さむい",
+          "romanization": "samui"
+        },
+        "ko": {
+          "term": "추워",
+          "romanization": "chuwo"
+        },
+        "hi": {
+          "term": "ठंडा",
+          "romanization": "thanda"
+        },
+        "tl": {
+          "term": "malamig"
+        },
+        "vi": {
+          "term": "lạnh"
+        },
+        "ar": {
+          "term": "بارد",
+          "romanization": "barid"
+        },
+        "sw": {
+          "term": "baridi"
+        },
+        "nl": {
+          "term": "koud"
+        }
+      }
+    },
+    {
+      "concept_id": "C100",
+      "category": "Feelings",
+      "concept_gloss": "hurt / ouch",
+      "languages": {
+        "en": {
+          "term": "ouch"
+        },
+        "es": {
+          "term": "ay"
+        },
+        "fr": {
+          "term": "aïe"
+        },
+        "de": {
+          "term": "aua"
+        },
+        "pt": {
+          "term": "ai"
+        },
+        "it": {
+          "term": "bua"
+        },
+        "zh": {
+          "term": "痛",
+          "romanization": "tòng"
+        },
+        "ja": {
+          "term": "いたい",
+          "romanization": "itai"
+        },
+        "ko": {
+          "term": "아파",
+          "romanization": "apa"
+        },
+        "hi": {
+          "term": "दर्द",
+          "romanization": "dard"
+        },
+        "tl": {
+          "term": "aray"
+        },
+        "vi": {
+          "term": "đau"
+        },
+        "ar": {
+          "term": "آخ",
+          "romanization": "akh"
+        },
+        "sw": {
+          "term": "uma"
+        },
+        "nl": {
+          "term": "au"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "Multilingual Early First-Words & Toddler Phonetics Reference Dataset"
+message: "If you use this dataset in research, educational tools, or software, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "WordSprout"
+    website: "https://wordsprout.xyz"
+repository-code: "https://github.com/KeNFT1/multilingual-first-words-dataset"
+url: "https://wordsprout.xyz"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-12-23"
+abstract: >-
+  An open, CC-BY-4.0 licensed reference dataset mapping 100 high-frequency early
+  toddler concepts across 15 languages (with standard romanization for non-Latin
+  scripts) alongside 52 cross-linguistic toddler pronunciation simplification
+  patterns (metathesis, cluster reduction, reduplication, consonant harmony,
+  folk etymology, weak syllable deletion, and gliding). Created for cultural,
+  educational, computational linguistics, and family memory-journaling reference;
+  not intended for clinical screening or diagnosis.
+keywords:
+  - dataset
+  - multilingual
+  - linguistics
+  - child-language
+  - first-words
+  - phonetics
+  - bilingual
+  - open-data
+  - cc-by-4.0
